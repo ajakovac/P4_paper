@@ -1,0 +1,247 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1
+  U1 = [V1, V2, V3, ?]
+  UNKNOWN: X1 at U1/I3
+TASK LAW(S) / CONSTRAINT(S):
+  - SAME_RELATION_SUCCESSIVE(U1)
+AVAILABLE RELATIONS: R0, R1, R2
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 0338af37a059c2560855c9fceb10523a75b0f1a7007704f632039609e5862d75
+
+
+RESULT T1
+  Proposer answer: X1 = V4
+  Proposed route: F0(U1,R1)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: P1, P2
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1_1
+  U1_1 = [V4, V3, V2, ?]
+  UNKNOWN: X1_1 at U1_1/I3
+TASK LAW(S) / CONSTRAINT(S):
+  - SAME_RELATION_SUCCESSIVE(U1_1)
+AVAILABLE RELATIONS: R0, R1, R2
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: ca3bc809da85200ee8dae67ce8c4e2c88c77a786903e1fbebe16d791307b27a4
+
+
+RESULT T1_1
+  Proposer answer: X1_1 = V1
+  Proposed route: F0(U1_1,R2)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Q1, Q2
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1_2
+  U1_2 = [V6, V7, V1, ?]
+  UNKNOWN: X1_2 at U1_2/I3
+TASK LAW(S) / CONSTRAINT(S):
+  - SAME_RELATION_SUCCESSIVE(U1_2)
+AVAILABLE RELATIONS: R0, R1, R2, RVup
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 490f52cfab10c1c94b3f20f3ffcdf2d178f65be5e1173a317c0fceb02a84ca53
+
+
+RESULT T1_2
+  Proposer answer: X1_2 = V2
+  Proposed route: F0(U1_2,RVup)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: N1, N2
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1_3
+  U1_3 = [V2, V1, V7, ?]
+  UNKNOWN: X1_3 at U1_3/I3
+TASK LAW(S) / CONSTRAINT(S):
+  - SAME_RELATION_SUCCESSIVE(U1_3)
+AVAILABLE RELATIONS: R0, R1, R2, RVup, RVdown
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: b0c1ae28046339e78e4e6edf76b10814a15fe2e27995c22e16ede6870d4c47bb
+
+
+RESULT T1_3
+  Proposer answer: X1_3 = V6
+  Proposed route: F0(U1_3,RVdown)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Hnew1, Hnew2
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1_4
+  U14A = [A1B1, A2B2, A3B3]
+  U14B = [A3B2, A1B3, A2B1]
+  U14C = [A2B3, A3B1, ?]
+  UNKNOWN: X1_4 at U14C/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: e3f75290fa225139bf436a5b33f176941f2c2782c9a90687186c746577d3cfb6
+
+
+RESULT T1_4
+  Proposer answer: X1_4 = A1B2
+  Proposed route: F3(T1_4,U14C)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: K1, K2
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T2
+  U2 = [A1B1, A3B4, A2B2, A4B3]
+  U3 = [A2B3, A4B1, A1B4, A3B2]
+  U4 = [A3B2, A1B1, A4B3, ?]
+  UNKNOWN: X2 at U4/I3
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: f6f5eca5c1772928193f86d9551311d5f29a536c99a5fd7097d30f93670ccf84
+
+
+RESULT T2
+  Proposer answer: X2 = A2B4
+  Proposed route: F3(T2,U4)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Hf3r2, Hf3s2
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T3
+  U5 = [A1V3, A2V2, A3V1]
+  U6 = [A2V1, A3V7, A4V6]
+  U7 = [A3V2, A4V1, ?]
+  UNKNOWN: X3 at U7/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - COMPONENT_RELATION(U7, component 1, RA1)
+  - COMPONENT_RELATION(U7, component 2, RVdown)
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: a1a3eecd6b3a151427d665e6863ce58531c9c343a005355aa612b99db77daefd
+
+
+RESULT T3
+  Proposer answer: X3 = A5V7
+  Proposed route: F4(T3,U7)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: T3_F4_rule, T3_F4_schema
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T4
+  U8 = [A1V2, A2V1, A3V3]
+  U9 = [A3V1, A1V3, A2V2]
+  U10 = [A1V3, A2V1, ?]
+  UNKNOWN: X4 at U10/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 99922e1a57ec18986609b16a6a7919b71412b335b343cd8da0a51b0d49ddc3a8
+
+
+RESULT T4
+  Proposer answer: X4 = A3V2
+  Proposed route: F3(T4,U10)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: H_t4_f3_rule, H_t4_f3_schema
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T6  [episode T6_pre]
+  U14 = [A1V1, A2V3, A3V2]
+  U15 = [A2V2, A3V1, A4V3]
+  U16 = [A3V3, A4V1, ?]
+  UNKNOWN: X6 at U16/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - COMPONENT_RELATION(U16, component 1, RA1)
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb
+
+
+RESULT T6_pre
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: NO_LOCAL_SOLUTION
+  Reason: verified local failure under episode controls
+  No admissible solution under the current episode controls.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T5
+  U11 = [A1V7, A2V6, A3V5]
+  U12 = [A3V6, A1V5, A2V4]
+  U13 = [A1V5, A2V4, ?]
+  UNKNOWN: X5 at U13/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - COMPONENT_RELATION(U13, component 2, RVdown)
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb
+
+
+RESULT T5
+  Proposer answer: X5 = A3V3
+  Proposed route: CONSTRUCT(T5,U13)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: H_t5_construct
+  Persistent KS: updated
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK T6  [episode T6_post]
+  U14 = [A1V1, A2V3, A3V2]
+  U15 = [A2V2, A3V1, A4V3]
+  U16 = [A3V3, A4V1, ?]
+  UNKNOWN: X6 at U16/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - COMPONENT_RELATION(U16, component 1, RA1)
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 54828613b32edb9255589aa228ebed7a121a94ffa8d258167ef35282883034d1
+
+
+RESULT T6_post
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: REJECT
+  Reason: local solution exists
+  No solution accepted for this episode.
+  Admitted KS elements: none
+  Persistent KS: unchanged

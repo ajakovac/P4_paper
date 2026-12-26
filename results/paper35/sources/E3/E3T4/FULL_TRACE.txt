@@ -1,0 +1,64 @@
+
+RESULT E3T4
+  Proposer answer: XE3T4 = C8
+  Proposed route: E3_CONSTRUCT(E3T4,e3_independent_argument_composition)
+  KSU: REJECT
+  Reason: unlicensed or duplicate KS description
+  No solution accepted for this episode.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+PROPOSER TRACE — NOT AN ACCEPTED SOLUTION
+  1. REACHABLE(A) -> A
+  2. Rseq(A) -> B
+  3. Rord(A) -> 1
+  4. MUL_NAT(1, 1) -> 1
+  5. Rord(A) -> 1
+  6. MUL_NAT(1, 1) -> 1
+  7. ADD_NAT(1, 1) -> 2
+  8. LN_TOKEN(B, 2) -> B2
+  9. EXAMPLE(A, 1, A, 1) -> B2
+  10. REACHABLE(B) -> B
+  11. Rseq(B) -> C
+  12. Rord(B) -> 2
+  13. MUL_NAT(2, 2) -> 4
+  14. Rord(B) -> 2
+  15. MUL_NAT(2, 2) -> 4
+  16. ADD_NAT(4, 4) -> 8
+  17. LN_TOKEN(C, 8) -> C8
+  18. EXAMPLE(B, 2, B, 2) -> C8
+  19. REACHABLE(A, B) -> B
+  20. Rseq(B) -> C
+  21. Rord(A) -> 1
+  22. MUL_NAT(1, 2) -> 2
+  23. Rord(B) -> 2
+  24. MUL_NAT(2, 3) -> 6
+  25. ADD_NAT(2, 6) -> 8
+  26. LN_TOKEN(C, 8) -> C8
+  27. BIND(XE3T4) -> C8
+
+PROPOSED KS ADDITIONS
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "tau_L,tau_N,tau_L,tau_N",
+    "kind": "procedure",
+    "output_type": "tau_LN",
+    "parents": [
+      "P_E3T1_HL",
+      "P_E3T2_HW",
+      "ADD_NAT"
+    ],
+    "procedure_family": "e3_independent_argument_composition",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": ""
+  },
+  "name": "P_E3T4_HI"
+}
+
+KSU PROPOSAL DECISIONS
+[]

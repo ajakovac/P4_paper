@@ -1,0 +1,97 @@
+test_changed_archived_controls_are_not_silently_replaced (test_archive_replay.ArchiveReplayTests.test_changed_archived_controls_are_not_silently_replaced) ... ok
+test_changed_recorded_decision_is_detected_and_not_repaired (test_archive_replay.ArchiveReplayTests.test_changed_recorded_decision_is_detected_and_not_repaired) ... ok
+test_episode_folder_replays_without_codex (test_archive_replay.ArchiveReplayTests.test_episode_folder_replays_without_codex) ... ok
+test_incomplete_archive_is_reported (test_archive_replay.ArchiveReplayTests.test_incomplete_archive_is_reported) ... ok
+test_E1_curriculum_actual_state (test_checked.CheckedTests.test_E1_curriculum_actual_state) ... ok
+test_E3_curriculum_actual_state (test_checked.CheckedTests.test_E3_curriculum_actual_state) ... ok
+test_absent_relation (test_checked.CheckedTests.test_absent_relation) ... ok
+test_altered_intermediate (test_checked.CheckedTests.test_altered_intermediate) ... ok
+test_disabled_construction (test_checked.CheckedTests.test_disabled_construction) ... ok
+test_disabled_insertion_valid_solution (test_checked.CheckedTests.test_disabled_insertion_valid_solution) ... ok
+test_disabled_proposals (test_checked.CheckedTests.test_disabled_proposals) ... ok
+test_duplicate_proposal (test_checked.CheckedTests.test_duplicate_proposal) ... ok
+test_e2_controls_fixed_state (test_checked.CheckedTests.test_e2_controls_fixed_state) ... ok
+test_e3_construction_requires_admission (test_checked.CheckedTests.test_e3_construction_requires_admission) ... ok
+test_e3_counterexample_rejected (test_checked.CheckedTests.test_e3_counterexample_rejected) ... ok
+test_e3_missing_parent (test_checked.CheckedTests.test_e3_missing_parent) ... ok
+test_e3_wrong_parent_description (test_checked.CheckedTests.test_e3_wrong_parent_description) ... ok
+test_fabricated_trace_step (test_checked.CheckedTests.test_fabricated_trace_step) ... ok
+test_false_no_solution (test_checked.CheckedTests.test_false_no_solution) ... ok
+test_id_collision (test_checked.CheckedTests.test_id_collision) ... ok
+test_id_injection (test_checked.CheckedTests.test_id_injection) ... ok
+test_invalid_proposal (test_checked.CheckedTests.test_invalid_proposal) ... ok
+test_missing_trace (test_checked.CheckedTests.test_missing_trace) ... ok
+test_no_checkpoint_loading_during_sequence (test_checked.CheckedTests.test_no_checkpoint_loading_during_sequence) ... Run summary: /tmp/tmpsneqbst2/V10R1_E1_20261225_135727_778311/READER_SUMMARY.txt
+RUN STATUS: COMPLETED
+Episodes attempted: 11/11
+KSU decisions: {"ACCEPT": 10, "NO_LOCAL_SOLUTION": 1}
+Process exit code: 0
+Run status: /tmp/tmpsneqbst2/V10R1_E1_20261225_135727_778311/RUN_STATUS.json
+Episode table: /tmp/tmpsneqbst2/V10R1_E1_20261225_135727_778311/EPISODE_RESULTS.md
+ok
+test_out_of_range (test_checked.CheckedTests.test_out_of_range) ... ok
+test_schema_accepts_generated_response (test_checked.CheckedTests.test_schema_accepts_generated_response) ... ok
+test_schema_rejects_extra (test_checked.CheckedTests.test_schema_rejects_extra) ... ok
+test_schema_rejects_false_array (test_checked.CheckedTests.test_schema_rejects_false_array) ... ok
+test_schema_requires_all_fields (test_checked.CheckedTests.test_schema_requires_all_fields) ... ok
+test_silent_extra_proposal_field (test_checked.CheckedTests.test_silent_extra_proposal_field) ... ok
+test_successor_boundary (test_checked.CheckedTests.test_successor_boundary) ... ok
+test_unknown_operation (test_checked.CheckedTests.test_unknown_operation) ... ok
+test_wrong_answer (test_checked.CheckedTests.test_wrong_answer) ... ok
+test_wrong_relation (test_checked.CheckedTests.test_wrong_relation) ... ok
+test_complete_rule_and_schema_are_accepted (test_f3_descriptions.F3DescriptionTests.test_complete_rule_and_schema_are_accepted) ... ok
+test_each_field_is_required_for_both_kinds (test_f3_descriptions.F3DescriptionTests.test_each_field_is_required_for_both_kinds) ... ok
+test_incomplete_rule_and_valid_schema_reproduce_recorded_rejection (test_f3_descriptions.F3DescriptionTests.test_incomplete_rule_and_valid_schema_reproduce_recorded_rejection) ... ok
+test_valid_schema_alone_remains_admissible (test_f3_descriptions.F3DescriptionTests.test_valid_schema_alone_remains_admissible) ... ok
+test_check_does_not_invoke_codex (test_launchers.LauncherTests.test_check_does_not_invoke_codex) ... ok
+test_latest_execution_error_is_visible (test_launchers.LauncherTests.test_latest_execution_error_is_visible) ... ok
+test_menu_returns_without_model_call (test_launchers.LauncherTests.test_menu_returns_without_model_call) ... ok
+test_model_selected_only_once (test_launchers.LauncherTests.test_model_selected_only_once) ... ok
+test_complete_new_batch_has_35_rows_and_separate_initial_states (test_paper_results.NewExecutionTests.test_complete_new_batch_has_35_rows_and_separate_initial_states) ... ok
+test_duplicate_new_episode_records_are_rejected (test_paper_results.NewExecutionTests.test_duplicate_new_episode_records_are_rejected) ... ok
+test_interrupted_started_call_is_not_reported_as_unattempted_or_no_solution (test_paper_results.NewExecutionTests.test_interrupted_started_call_is_not_reported_as_unattempted_or_no_solution) ... ok
+test_interruption_leaves_batch_table_with_interruption_status (test_paper_results.NewExecutionTests.test_interruption_leaves_batch_table_with_interruption_status) ... ok
+test_new_batch_continues_after_scientific_rejection_and_marks_unattempted (test_paper_results.NewExecutionTests.test_new_batch_continues_after_scientific_rejection_and_marks_unattempted) ... ok
+test_transport_failure_stops_batch_and_preserves_execution_error_category (test_paper_results.NewExecutionTests.test_transport_failure_stops_batch_and_preserves_execution_error_category) ... ok
+test_all_13_raw_records_replay_without_provider (test_paper_results.PaperEvidenceTests.test_all_13_raw_records_replay_without_provider) ... ok
+test_all_35_historical_observations_and_three_distinct_rejections (test_paper_results.PaperEvidenceTests.test_all_35_historical_observations_and_three_distinct_rejections) ... ok
+test_changed_source_is_detected_before_regeneration (test_paper_results.PaperEvidenceTests.test_changed_source_is_detected_before_regeneration) ... ok
+test_declared_raw_record_cannot_silently_disappear (test_paper_results.PaperEvidenceTests.test_declared_raw_record_cannot_silently_disappear) ... ok
+test_generated_csv_json_and_latex_cover_the_same_rows (test_paper_results.PaperEvidenceTests.test_generated_csv_json_and_latex_cover_the_same_rows) ... ok
+test_manifest_paths_cannot_escape_evidence_folder (test_paper_results.PaperEvidenceTests.test_manifest_paths_cannot_escape_evidence_folder) ... ok
+test_missing_metadata_are_not_filled_from_current_profile (test_paper_results.PaperEvidenceTests.test_missing_metadata_are_not_filled_from_current_profile) ... ok
+test_outdated_generated_table_is_detected (test_paper_results.PaperEvidenceTests.test_outdated_generated_table_is_detected) ... ok
+test_scientific_files_are_byte_identical (test_paper_results.PaperEvidenceTests.test_scientific_files_are_byte_identical) ... ok
+test_summary_disagreement_is_rejected_even_without_hash_check (test_paper_results.PaperEvidenceTests.test_summary_disagreement_is_rejected_even_without_hash_check) ... ok
+test_table_menu_is_offline_and_needs_no_model_selection (test_paper_results.PaperEvidenceTests.test_table_menu_is_offline_and_needs_no_model_selection) ... ok
+test_full_console_output (test_reporting.ReportingTests.test_full_console_output) ... ok
+test_malformed_response_still_reported (test_reporting.ReportingTests.test_malformed_response_still_reported) ... ok
+test_rejected_trace_is_never_labelled_checked (test_reporting.ReportingTests.test_rejected_trace_is_never_labelled_checked) ... ok
+test_task_result_and_full_trace_saved (test_reporting.ReportingTests.test_task_result_and_full_trace_saved) ... ok
+test_explicit_client_path_with_spaces (test_runtime.ClientDiscoveryTests.test_explicit_client_path_with_spaces) ... ok
+test_invalid_explicit_path_is_not_silently_ignored (test_runtime.ClientDiscoveryTests.test_invalid_explicit_path_is_not_silently_ignored) ... ok
+test_windows_spyder_refreshes_npm_and_registry_paths (test_runtime.ClientDiscoveryTests.test_windows_spyder_refreshes_npm_and_registry_paths) ... ok
+test_all_experiments_continue_independent_groups_after_rejection (test_runtime.RuntimeTests.test_all_experiments_continue_independent_groups_after_rejection) ... ok
+test_all_experiments_stop_after_transport_failure (test_runtime.RuntimeTests.test_all_experiments_stop_after_transport_failure) ... ok
+test_all_root_launchers_use_shared_ide_handling (test_runtime.RuntimeTests.test_all_root_launchers_use_shared_ide_handling) ... ok
+test_auth_failure_preserves_exit_and_raw_stderr (test_runtime.RuntimeTests.test_auth_failure_preserves_exit_and_raw_stderr) ... ok
+test_client_probe_failure_has_saved_help (test_runtime.RuntimeTests.test_client_probe_failure_has_saved_help) ... ok
+test_execution_error_has_distinct_code_and_status (test_runtime.RuntimeTests.test_execution_error_has_distinct_code_and_status) ... ok
+test_failed_transport_still_saves_task_ks_and_result (test_runtime.RuntimeTests.test_failed_transport_still_saves_task_ks_and_result) ... ok
+test_invalid_json_is_archived (test_runtime.RuntimeTests.test_invalid_json_is_archived) ... ok
+test_missing_codex_is_archived_without_exception (test_runtime.RuntimeTests.test_missing_codex_is_archived_without_exception) ... ok
+test_missing_model_flag_does_not_silently_change_model (test_runtime.RuntimeTests.test_missing_model_flag_does_not_silently_change_model) ... ok
+test_nonzero_process_never_accepts_even_valid_stdout (test_runtime.RuntimeTests.test_nonzero_process_never_accepts_even_valid_stdout) ... ok
+test_probe_timeout_is_archived (test_runtime.RuntimeTests.test_probe_timeout_is_archived) ... ok
+test_real_subprocess_stdout_round_trip (test_runtime.RuntimeTests.test_real_subprocess_stdout_round_trip) ... ok
+test_rejection_status_preserves_stop_and_state (test_runtime.RuntimeTests.test_rejection_status_preserves_stop_and_state) ... ok
+test_spyder_ignores_editor_command_line_arguments (test_runtime.RuntimeTests.test_spyder_ignores_editor_command_line_arguments) ... ok
+test_spyder_returns_rejection_code_without_systemexit (test_runtime.RuntimeTests.test_spyder_returns_rejection_code_without_systemexit) ... ok
+test_stdout_json_fallback_is_saved_and_hashed (test_runtime.RuntimeTests.test_stdout_json_fallback_is_saved_and_hashed) ... ok
+test_terminal_preserves_nonzero_exit_code (test_runtime.RuntimeTests.test_terminal_preserves_nonzero_exit_code) ... ok
+test_wrong_protocol_never_reaches_ready (test_runtime.RuntimeTests.test_wrong_protocol_never_reaches_ready) ... ok
+
+----------------------------------------------------------------------
+Ran 85 tests in 5.278s
+
+OK

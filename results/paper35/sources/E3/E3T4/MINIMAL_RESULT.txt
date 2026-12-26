@@ -1,0 +1,9 @@
+
+RESULT E3T4
+  Proposer answer: XE3T4 = C8
+  Proposed route: E3_CONSTRUCT(E3T4,e3_independent_argument_composition)
+  KSU: REJECT
+  Reason: unlicensed or duplicate KS description
+  No solution accepted for this episode.
+  Admitted KS elements: none
+  Persistent KS: unchanged

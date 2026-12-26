@@ -1,0 +1,99 @@
+{
+  "binding": {
+    "unknown": "X1_4",
+    "value": "A1B2"
+  },
+  "outcome": "SOLUTION",
+  "proposals": [
+    {
+      "description": {
+        "associated_relation": "",
+        "component_mode": "",
+        "formation_kind": "positional_projection",
+        "input_type": "",
+        "kind": "schema",
+        "output_type": "",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "1",
+        "structure_arity": "2",
+        "structure_constructor": "Pair",
+        "uses_procedure": "PROJECT"
+      },
+      "name": "K1"
+    },
+    {
+      "description": {
+        "associated_relation": "",
+        "component_mode": "",
+        "formation_kind": "positional_projection",
+        "input_type": "",
+        "kind": "schema",
+        "output_type": "",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "2",
+        "structure_arity": "2",
+        "structure_constructor": "Pair",
+        "uses_procedure": "PROJECT"
+      },
+      "name": "K2"
+    }
+  ],
+  "protocol": "KS_CHECKED_V09",
+  "route": "F3(T1_4,U14C)",
+  "task_id": "T1_4",
+  "trace": [
+    {
+      "args": [
+        "U14C",
+        "1",
+        "U14A",
+        "U14B"
+      ],
+      "op": "REFERENCE_DOMAIN",
+      "result": "A1,A2,A3"
+    },
+    {
+      "args": [
+        "U14C",
+        "1"
+      ],
+      "op": "RESIDUAL",
+      "result": "A1"
+    },
+    {
+      "args": [
+        "U14C",
+        "2",
+        "U14A",
+        "U14B"
+      ],
+      "op": "REFERENCE_DOMAIN",
+      "result": "B1,B2,B3"
+    },
+    {
+      "args": [
+        "U14C",
+        "2"
+      ],
+      "op": "RESIDUAL",
+      "result": "B2"
+    },
+    {
+      "args": [
+        "A1",
+        "B2"
+      ],
+      "op": "PAIR",
+      "result": "A1B2"
+    },
+    {
+      "args": [
+        "X1_4"
+      ],
+      "op": "BIND",
+      "result": "A1B2"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import tempfile
 import time
 import zipfile
 from pathlib import Path
+from codex_client import ClientError, locate_codex
 
 from e2_group_a import evaluate_e2_group_a, screen_lines as e2_screen_lines, write_e2_artifacts, build_minimal_check_bundle as build_e2_minimal_check_bundle
 from e3_composition import evaluate_e3, screen_lines as e3_screen_lines, write_e3_artifacts, build_minimal_check_bundle as build_e3_minimal_check_bundle, reader_line as e3_reader_line, verify_checkpoint_chain as verify_e3_checkpoint_chain
@@ -62,12 +63,7 @@ def utc_stamp() -> str:
 
 
 def find_codex() -> str | None:
-    names = ['codex.cmd', 'codex'] if os.name == 'nt' else ['codex', 'codex.cmd']
-    for name in names:
-        p = shutil.which(name)
-        if p:
-            return p
-    return None
+    return locate_codex()
 
 
 def run_text(cmd, **kwargs):
@@ -312,12 +308,15 @@ def require_approved_taep():
     return approval
 
 def codex_environment(codex: str, run_dir: Path):
-    version = run_text([codex, '--version'])
-    help_run = run_text([codex, 'exec', '--help'])
+    version = run_text([codex, '--version'], timeout=20)
+    help_run = run_text([codex, 'exec', '--help'], timeout=20)
     vt = (version.stdout or version.stderr or '').strip()
     ht = (help_run.stdout or '') + '\n' + (help_run.stderr or '')
     write_text_exact(run_dir / 'codex_version.txt', vt + '\n')
     write_text_exact(run_dir / 'codex_exec_help.txt', ht)
+    if version.returncode or help_run.returncode:
+        raise ClientError('CLIENT_PROBE_FAILED',
+                          'Codex --version or exec --help failed. See codex_version.txt and codex_exec_help.txt.')
     return vt, ht
 
 
@@ -335,14 +334,16 @@ def build_cmd(codex: str, help_text: str, schema_path: Path, final_path: Path):
     if cfg.get('ignore_rules') and '--ignore-rules' in help_text:
         cmd.append('--ignore-rules')
     model = cfg.get('model')
-    if model and '--model' in help_text:
+    if model:
+        if '--model' not in help_text:
+            raise ClientError('CLIENT_CAPABILITY', 'This Codex CLI cannot enforce the selected --model.')
         cmd += ['--model', model]
     effort = _normalize_effort(cfg.get('reasoning_effort', ''))
     if effort:
         if '--config' in help_text or re.search(r'(^|\s)-c([,\s]|$)', help_text):
             cmd += ['-c', f'model_reasoning_effort="{effort}"']
         else:
-            raise RuntimeError('This Codex CLI does not expose -c/--config; cannot enforce the selected reasoning effort.')
+            raise ClientError('CLIENT_CAPABILITY', 'This Codex CLI does not expose -c/--config; cannot enforce the selected reasoning effort.')
     if '--output-schema' in help_text:
         cmd += ['--output-schema', str(schema_path)]
     if '--output-last-message' in help_text:
@@ -383,97 +384,120 @@ def audit_zip(run_dir: Path):
 
 
 def execute_request(name: str, prompt: str, schema_obj: dict, pre: dict, post_checks, run_dir: Path):
+    """Archive a request and diagnose startup/transport errors without changing it."""
     total_started = time.monotonic()
     print(f'[{name}] prepare', flush=True)
     run_dir.mkdir(parents=True, exist_ok=False)
-
     setup_started = time.monotonic()
     write_text_exact(run_dir / 'REQUEST.txt', prompt)
     pre = dict(pre)
     pre['request_sha256'] = sha_file(run_dir / 'REQUEST.txt')
     write_json(run_dir / 'PRE_ENVELOPE.json', pre)
-
-    codex = find_codex()
-    if not codex:
-        raise RuntimeError('codex.cmd/codex not found on PATH')
-    env_started = time.monotonic()
-    version, help_text = codex_environment(codex, run_dir)
-    env_probe_seconds = time.monotonic() - env_started
-
     schema_path = run_dir / 'OUTPUT.schema.json'
     write_json(schema_path, schema_obj)
     final = run_dir / 'FINAL_MESSAGE.txt'
-    cmd = build_cmd(codex, help_text, schema_path, final)
-    cmd_public = [str(x) for x in cmd[:-1]] + ['<STDIN>']
     proposer_cfg = active_proposer_configuration()
     write_json(run_dir / 'PROPOSER_CONFIGURATION.json', proposer_cfg)
-    write_json(run_dir / 'EXECUTION_POLICY.json', {
-        'command': cmd_public,
-        'cwd_policy': 'fresh_temporary_directory',
-        'input_transport': 'stdin',
-        'automatic_retries': 0,
-        'codex_version': version,
-        'proposer_configuration': proposer_cfg,
-    })
-    setup_seconds = time.monotonic() - setup_started - env_probe_seconds
-
-    with tempfile.TemporaryDirectory(prefix='LML_LLM_ENVELOPE_') as td:
-        work = Path(td)
-        local_schema = work / 'OUTPUT.schema.json'
-        local_schema.write_bytes(schema_path.read_bytes())
-        local_final = work / 'FINAL_MESSAGE.txt'
-        cmd = build_cmd(codex, help_text, local_schema, local_final)
-        print(f'[{name}] Codex running ...', flush=True)
-        started = time.monotonic()
-        p = run_text(cmd, cwd=str(work), input=prompt)
-        codex_seconds = time.monotonic() - started
-        print(f'[{name}] Codex finished: exit={p.returncode}, {codex_seconds:.1f}s', flush=True)
-        write_text_exact(run_dir / 'stdout.txt', p.stdout or '')
-        write_text_exact(run_dir / 'stderr.txt', p.stderr or '')
-        if local_final.exists():
-            final.write_bytes(local_final.read_bytes())
-
-    parse_started = time.monotonic()
     post = {
-        'name': name,
-        'codex_exit_code': p.returncode,
-        'stdout_sha256': sha_file(run_dir / 'stdout.txt'),
-        'stderr_sha256': sha_file(run_dir / 'stderr.txt'),
-        'final_message_present': final.exists(),
-        'parse_status': 'NOT_ATTEMPTED',
-        'transport_status': 'REJECTED',
-        'checks': {},
+        'name': name, 'codex_exit_code': None, 'final_message_present': False,
+        'parse_status': 'NOT_ATTEMPTED', 'transport_status': 'REJECTED',
+        'checks': {}, 'error_kind': None, 'error_message': None,
     }
+    execution = {
+        'command': None, 'cwd_policy': 'fresh_temporary_directory',
+        'input_transport': 'stdin', 'automatic_retries': 0,
+        'codex_version': None, 'proposer_configuration': proposer_cfg,
+        'runtime_release': 'v09r4_RUN_STATUS',
+    }
+    write_json(run_dir / 'EXECUTION_POLICY.json', execution)
+    stdout = stderr = ''
     data = None
-    raw = ''
-    if p.returncode == 0:
+    env_probe_seconds = codex_seconds = parse_validation_seconds = 0.0
+    try:
+        codex = find_codex()
+        if not codex:
+            raise ClientError('CLIENT_NOT_FOUND',
+                              'Codex was not found. Use menu C or CONFIGURE_CODEX.py to select an installed client; '
+                              'P4_CODEX_PATH may also name its executable.')
+        env_started = time.monotonic()
         try:
-            data, raw = parse_final(final, p.stdout or '')
-            post['parse_status'] = 'JSON_OK'
-            post['final_message_sha256'] = sha_file(final)
-            ok, checks = post_checks(data)
-            post['checks'] = checks
-            post['transport_status'] = 'READY_FOR_REVIEW' if ok else 'REVIEW_REQUIRED'
-            write_json(run_dir / 'TRANSITION_OUTPUT.json', data)
-        except Exception as e:
-            post['parse_status'] = 'JSON_ERROR'
-            post['parse_error'] = str(e)
-    parse_validation_seconds = time.monotonic() - parse_started
+            version, help_text = codex_environment(codex, run_dir)
+        finally:
+            env_probe_seconds = time.monotonic() - env_started
+        cmd = build_cmd(codex, help_text, schema_path, final)
+        execution.update(command=[str(x) for x in cmd[:-1]] + ['<STDIN>'], codex_version=version)
+        write_json(run_dir / 'EXECUTION_POLICY.json', execution)
+        with tempfile.TemporaryDirectory(prefix='LML_LLM_ENVELOPE_') as td:
+            work = Path(td)
+            local_schema = work / 'OUTPUT.schema.json'
+            local_schema.write_bytes(schema_path.read_bytes())
+            local_final = work / 'FINAL_MESSAGE.txt'
+            cmd = build_cmd(codex, help_text, local_schema, local_final)
+            print(f'[{name}] Codex running ...', flush=True)
+            started = time.monotonic()
+            try:
+                process = run_text(cmd, cwd=str(work), input=prompt)
+            finally:
+                codex_seconds = time.monotonic() - started
+            stdout, stderr = process.stdout or '', process.stderr or ''
+            post['codex_exit_code'] = process.returncode
+            print(f'[{name}] Codex finished: exit={process.returncode}, {codex_seconds:.1f}s', flush=True)
+            if local_final.exists():
+                final.write_bytes(local_final.read_bytes())
+        if process.returncode:
+            post['error_kind'] = ('AUTHENTICATION' if re.search(
+                r'401|unauthorized|missing bearer', stderr, re.I) else 'CLIENT_OR_PROVIDER_ERROR')
+            post['error_message'] = 'Codex returned a nonzero process exit code. See stdout.txt and stderr.txt.'
+        else:
+            parse_started = time.monotonic()
+            try:
+                data, raw = parse_final(final, stdout)
+                post['parse_status'] = 'JSON_OK'
+                # Older clients may return the JSON on stdout without a final file.
+                # Preserve raw stdout separately and hash the actual saved JSON text.
+                post['response_source'] = 'final_message_file' if final.exists() else 'stdout'
+                if not final.exists():
+                    write_text_exact(final, raw)
+                post['final_message_sha256'] = sha_file(final)
+                write_json(run_dir / 'TRANSITION_OUTPUT.json', data)
+                ok, checks = post_checks(data)
+                post['checks'] = checks
+                post['transport_status'] = 'READY_FOR_REVIEW' if ok else 'REVIEW_REQUIRED'
+                if not ok:
+                    post.update(error_kind='RESPONSE_PROTOCOL', error_message='Parsed response failed the transport protocol checks.')
+            except (ValueError, TypeError, AttributeError, KeyError) as exc:
+                post['error_kind'] = 'RESPONSE_JSON' if post['parse_status'] != 'JSON_OK' else 'RESPONSE_PROTOCOL'
+                if post['parse_status'] != 'JSON_OK':
+                    post['parse_status'] = 'JSON_ERROR'
+                post['parse_error'] = str(exc)
+                post['error_message'] = str(exc)
+            finally:
+                parse_validation_seconds = time.monotonic() - parse_started
+    except ClientError as exc:
+        post.update(error_kind=exc.kind, error_message=str(exc))
+    except subprocess.TimeoutExpired as exc:
+        post.update(error_kind='CLIENT_PROBE_TIMEOUT', error_message=f'Codex client probe exceeded {exc.timeout} seconds.')
+    except OSError as exc:
+        post.update(error_kind='CLIENT_IO_ERROR', error_message=str(exc))
 
+    write_text_exact(run_dir / 'stdout.txt', stdout)
+    write_text_exact(run_dir / 'stderr.txt', stderr)
+    post.update(stdout_sha256=sha_file(run_dir / 'stdout.txt'),
+                stderr_sha256=sha_file(run_dir / 'stderr.txt'),
+                final_message_present=final.exists())
     post_started = time.monotonic()
     write_json(run_dir / 'POST_ENVELOPE.json', post)
-    lines = [f'name={name}', f'exit_code={p.returncode}', f'parse={post["parse_status"]}', f'transport={post["transport_status"]}']
-    for k, v in post.get('checks', {}).items():
-        lines.append(f'{k}={v}')
+    lines = [f'name={name}', f'exit_code={post["codex_exit_code"]}',
+             f'parse={post["parse_status"]}', f'transport={post["transport_status"]}']
+    if post['error_kind']:
+        lines += [f'error_kind={post["error_kind"]}', f'error={post["error_message"]}']
     write_text_exact(run_dir / 'SUMMARY.txt', '\n'.join(lines) + '\n')
     post_files_seconds = time.monotonic() - post_started
-
     audit_started = time.monotonic()
     audit_zip(run_dir)
     initial_audit_seconds = time.monotonic() - audit_started
-
     runtime = {
-        'request_setup_seconds': round(setup_seconds, 6),
+        'request_setup_seconds': round(time.monotonic() - setup_started - env_probe_seconds - codex_seconds - parse_validation_seconds - post_files_seconds - initial_audit_seconds, 6),
         'codex_environment_probe_seconds': round(env_probe_seconds, 6),
         'codex_execution_seconds': round(codex_seconds, 6),
         'parse_validation_seconds': round(parse_validation_seconds, 6),
@@ -482,8 +506,6 @@ def execute_request(name: str, prompt: str, schema_obj: dict, pre: dict, post_ch
         'execute_request_total_seconds': round(time.monotonic() - total_started, 6),
     }
     write_json(run_dir / 'RUNTIME_DIAGNOSTIC.json', runtime)
-    # Rebuild once so the diagnostic itself is archived.  run_one may later
-    # extend this diagnostic with display/final-audit timings and rebuild again.
     audit_zip(run_dir)
     print(f'[{name}] post: {post["transport_status"]}', flush=True)
     return post, data, runtime
@@ -938,7 +960,7 @@ def health():
     audit_zip(run_dir)
     print('HEALTH:', post['transport_status'])
     print('Audit:', run_dir / 'AUDIT_BUNDLE.zip')
-    return 0 if post['transport_status'] == 'READY_FOR_REVIEW' else 4
+    return 0 if post['transport_status'] == 'READY_FOR_REVIEW' else 5
 
 
 def invocation_text(r):
@@ -1442,7 +1464,7 @@ def main():
         return health()
     if a.cmd == 'run':
         post, _, _ = run_one(a.run_id)
-        return 0 if post['transport_status'] == 'READY_FOR_REVIEW' else 4
+        return 0 if post['transport_status'] == 'READY_FOR_REVIEW' else 5
     if a.cmd == 'full':
         return full()
     if a.cmd == 'experiment':

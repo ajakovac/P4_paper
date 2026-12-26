@@ -1,45 +1,63 @@
-v09r2 SOFTWARE VALIDATION. No live LLM calls.
-Tasks, controls, protocol, KSU and Codex transport unchanged from v09r1.
-test_E1_curriculum_actual_state (test_checked.CheckedTests.test_E1_curriculum_actual_state) ... ok
-test_E3_curriculum_actual_state (test_checked.CheckedTests.test_E3_curriculum_actual_state) ... ok
-test_absent_relation (test_checked.CheckedTests.test_absent_relation) ... ok
-test_altered_intermediate (test_checked.CheckedTests.test_altered_intermediate) ... ok
-test_disabled_construction (test_checked.CheckedTests.test_disabled_construction) ... ok
-test_disabled_insertion_valid_solution (test_checked.CheckedTests.test_disabled_insertion_valid_solution) ... ok
-test_disabled_proposals (test_checked.CheckedTests.test_disabled_proposals) ... ok
-test_duplicate_proposal (test_checked.CheckedTests.test_duplicate_proposal) ... ok
-test_e2_controls_fixed_state (test_checked.CheckedTests.test_e2_controls_fixed_state) ... ok
-test_e3_construction_requires_admission (test_checked.CheckedTests.test_e3_construction_requires_admission) ... ok
-test_e3_counterexample_rejected (test_checked.CheckedTests.test_e3_counterexample_rejected) ... ok
-test_e3_missing_parent (test_checked.CheckedTests.test_e3_missing_parent) ... ok
-test_e3_wrong_parent_description (test_checked.CheckedTests.test_e3_wrong_parent_description) ... ok
-test_fabricated_trace_step (test_checked.CheckedTests.test_fabricated_trace_step) ... ok
-test_false_no_solution (test_checked.CheckedTests.test_false_no_solution) ... ok
-test_id_collision (test_checked.CheckedTests.test_id_collision) ... ok
-test_id_injection (test_checked.CheckedTests.test_id_injection) ... ok
-test_invalid_proposal (test_checked.CheckedTests.test_invalid_proposal) ... ok
-test_missing_trace (test_checked.CheckedTests.test_missing_trace) ... ok
-test_no_checkpoint_loading_during_sequence (test_checked.CheckedTests.test_no_checkpoint_loading_during_sequence) ... ok
-test_out_of_range (test_checked.CheckedTests.test_out_of_range) ... ok
-test_schema_accepts_generated_response (test_checked.CheckedTests.test_schema_accepts_generated_response) ... ok
-test_schema_rejects_extra (test_checked.CheckedTests.test_schema_rejects_extra) ... ok
-test_schema_rejects_false_array (test_checked.CheckedTests.test_schema_rejects_false_array) ... ok
-test_schema_requires_all_fields (test_checked.CheckedTests.test_schema_requires_all_fields) ... ok
-test_silent_extra_proposal_field (test_checked.CheckedTests.test_silent_extra_proposal_field) ... ok
-test_successor_boundary (test_checked.CheckedTests.test_successor_boundary) ... ok
-test_unknown_operation (test_checked.CheckedTests.test_unknown_operation) ... ok
-test_wrong_answer (test_checked.CheckedTests.test_wrong_answer) ... ok
-test_wrong_relation (test_checked.CheckedTests.test_wrong_relation) ... ok
-test_check_does_not_invoke_codex (test_launchers.LauncherTests.test_check_does_not_invoke_codex) ... ok
-test_latest_execution_error_is_visible (test_launchers.LauncherTests.test_latest_execution_error_is_visible) ... ok
-test_menu_returns_without_model_call (test_launchers.LauncherTests.test_menu_returns_without_model_call) ... ok
-test_model_selected_only_once (test_launchers.LauncherTests.test_model_selected_only_once) ... ok
-test_full_console_output (test_reporting.ReportingTests.test_full_console_output) ... ok
-test_malformed_response_still_reported (test_reporting.ReportingTests.test_malformed_response_still_reported) ... ok
-test_rejected_trace_is_never_labelled_checked (test_reporting.ReportingTests.test_rejected_trace_is_never_labelled_checked) ... ok
-test_task_result_and_full_trace_saved (test_reporting.ReportingTests.test_task_result_and_full_trace_saved) ... ok
+P4 ENVELOPE v10r1 -- LOCAL VALIDATION, 25 DECEMBER 2026
 
-----------------------------------------------------------------------
-Ran 38 tests in 1.366s
+SOFTWARE
+85 offline tests passed on Linux / Python 3.12.16.
+Command: python -m unittest discover -s tests -v
+Transcript: validation/UNIT_TESTS.txt
 
-OK
+The tests cover the original checker, types, provenance, admission rules,
+E2/E3 controls, construction/reuse, transport failures, stdout fallback,
+client discovery, model capability checks, Spyder return handling and replay.
+New tests cover all 35 historical rows, source/summary consistency, missing
+metadata, altered sources, stale reports, missing raw files, source path bounds,
+new batch stopping/continuation, unattempted/incomplete records, interrupted
+batches and a complete synthetic 35-episode batch with independent initial
+states. Synthetic fixture responses are software tests, not LLM observations.
+
+HISTORICAL EVIDENCE
+35 reported episode executions: 25 accepted solutions, 3 rejected responses,
+7 externally confirmed no-local-solution responses. No execution-error
+outcome is included in these four reported passes.
+309 preserved source files pass SHA-256 checks. Summary coverage is 35/35.
+Complete raw coverage is 13/35: all 11 second-E1 episodes and the last two E3
+episodes. The other 22 entries have summary-level evidence and are not replayed.
+All 13 raw episodes match the saved decision, reason, admitted element list,
+KS-before hash, KS-after hash and KS-after text under offline replay.
+The false T6_post no-solution claim and the E3T4 description remain rejected.
+No missing raw response or missing invocation metadata was reconstructed.
+
+SCIENTIFIC IDENTITY AND VERSIONS
+65 scientific/configuration/input files match the v09r3 snapshot byte for byte.
+The complete original v09r2/v09r3 ZIPs are included with SHA-256 identities.
+Both historical packages contain the same KSU bytes as the v10r1 runtime.
+v09r3 adds the F3 description clarification; the checked contract and KSU
+are unchanged. v10r1 is an executable/archive/reporting release; it is not
+assigned retrospectively to the historical observations.
+
+TABLE AND LATEX
+The Markdown, CSV, JSON and appendix LaTeX are generated from one validated
+35-row data collection. The appendix fragment compiled with pdfLaTeX twice,
+producing a one-page preview with 37 links. A second 375 pt manuscript-width
+layout compiled without overflow or undefined references. The rendered final
+page was inspected. The exact MDPI class was not supplied; this is a fragment
+validation, not a typeset rebuild of the whole manuscript. longtable and
+hyperref must be loaded by the host manuscript.
+The caption states that 35 executions do not constitute 35 independent problems.
+
+DISTRIBUTION AND GIT
+Local Git checkouts with core.autocrlf=false and core.autocrlf=true both pass
+release integrity, generated-table checks and all 13 raw-record replays.
+Details: validation/GIT_CHECKOUT_CHECKS.json
+Root and direct runner CLI commands were checked from another working directory.
+The final ZIP is checked after fresh extraction by the release build procedure.
+Relative Markdown result/version links resolve to files included in the release.
+The original submitted R1 manuscript was not edited.
+
+LIMITS AND PUBLICATION
+No provider request was made for this release. Native Windows/Spyder execution
+and remote GitHub Actions were not run here. Windows discovery/IDE behavior
+has offline regression coverage; checkout line-ending checks were local.
+The GitHub repository was not changed. Public links target the repository
+paths that will exist after upload; use a fixed release/tag/commit for the
+final paper citation. Current availability of the historical model identifier
+or deterministic reproduction of LLM proposals is not asserted.

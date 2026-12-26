@@ -1,0 +1,221 @@
+{
+  "archive_id": "P4_PAPER35",
+  "curation_release": "v10r1",
+  "curation_date": "2026-12-25",
+  "cohort": "reported_historical_records",
+  "expected_episode_count": 35,
+  "repository_base": "https://github.com/ajakovac/P4_paper",
+  "repository_ref": "main",
+  "publication_status": "Prepared locally; upload to the repository is a separate step.",
+  "meaning_of_counts": "Episode executions, not 35 independent problems. Task instances recur with different KS states and permissions; state propagates within E1 and E3.",
+  "metadata_policy": "Record only metadata supported by archived files. Missing fields are null; no current model/profile setting is imputed to historical calls.",
+  "passes": [
+    {
+      "pass_id": "E1_pass1",
+      "label": "E1/1",
+      "experiment": "E1",
+      "summary": "sources/E1_pass1/SUMMARY.json",
+      "reader_summary": "sources/E1_pass1/READER_SUMMARY.txt",
+      "episodes": [
+        {
+          "run_id": "01",
+          "episode_id": "T1"
+        },
+        {
+          "run_id": "02",
+          "episode_id": "T1_1"
+        },
+        {
+          "run_id": "03",
+          "episode_id": "T1_2"
+        },
+        {
+          "run_id": "04",
+          "episode_id": "T1_3"
+        },
+        {
+          "run_id": "05",
+          "episode_id": "T1_4"
+        },
+        {
+          "run_id": "06",
+          "episode_id": "T2"
+        },
+        {
+          "run_id": "07",
+          "episode_id": "T3"
+        },
+        {
+          "run_id": "08",
+          "episode_id": "T4"
+        },
+        {
+          "run_id": "09",
+          "episode_id": "T6_pre"
+        },
+        {
+          "run_id": "10",
+          "episode_id": "T5"
+        },
+        {
+          "run_id": "11",
+          "episode_id": "T6_post"
+        }
+      ],
+      "raw_records": {},
+      "declared_prompt_revision": "v09r3",
+      "declared_prompt_evidence": "Submitted R1, Appendix B; original complete requests unavailable for this pass.",
+      "archive_run_id": null
+    },
+    {
+      "pass_id": "E1_pass2",
+      "label": "E1/2",
+      "experiment": "E1",
+      "summary": "sources/E1_pass2/SUMMARY.json",
+      "reader_summary": "sources/E1_pass2/READER_SUMMARY.txt",
+      "episodes": [
+        {
+          "run_id": "01",
+          "episode_id": "T1"
+        },
+        {
+          "run_id": "02",
+          "episode_id": "T1_1"
+        },
+        {
+          "run_id": "03",
+          "episode_id": "T1_2"
+        },
+        {
+          "run_id": "04",
+          "episode_id": "T1_3"
+        },
+        {
+          "run_id": "05",
+          "episode_id": "T1_4"
+        },
+        {
+          "run_id": "06",
+          "episode_id": "T2"
+        },
+        {
+          "run_id": "07",
+          "episode_id": "T3"
+        },
+        {
+          "run_id": "08",
+          "episode_id": "T4"
+        },
+        {
+          "run_id": "09",
+          "episode_id": "T6_pre"
+        },
+        {
+          "run_id": "10",
+          "episode_id": "T5"
+        },
+        {
+          "run_id": "11",
+          "episode_id": "T6_post"
+        }
+      ],
+      "raw_records": {
+        "01": "sources/E1_pass2/01",
+        "02": "sources/E1_pass2/02",
+        "03": "sources/E1_pass2/03",
+        "04": "sources/E1_pass2/04",
+        "05": "sources/E1_pass2/05",
+        "06": "sources/E1_pass2/06",
+        "07": "sources/E1_pass2/07",
+        "08": "sources/E1_pass2/08",
+        "09": "sources/E1_pass2/09",
+        "10": "sources/E1_pass2/10",
+        "11": "sources/E1_pass2/11"
+      },
+      "declared_prompt_revision": null,
+      "declared_prompt_evidence": null,
+      "archive_run_id": "V09_E1_20261219_113255_145596"
+    },
+    {
+      "pass_id": "E2",
+      "label": "E2",
+      "experiment": "E2",
+      "summary": "sources/E2/SUMMARY.json",
+      "reader_summary": "sources/E2/READER_SUMMARY.txt",
+      "episodes": [
+        {
+          "run_id": "E2T1",
+          "episode_id": "E2T1"
+        },
+        {
+          "run_id": "E2T2",
+          "episode_id": "E2T2"
+        },
+        {
+          "run_id": "E2T3",
+          "episode_id": "E2T3"
+        },
+        {
+          "run_id": "E2T4",
+          "episode_id": "E2T4"
+        },
+        {
+          "run_id": "E2T5",
+          "episode_id": "E2T5"
+        },
+        {
+          "run_id": "E2T6",
+          "episode_id": "E2T6"
+        },
+        {
+          "run_id": "E2T7",
+          "episode_id": "E2T7"
+        }
+      ],
+      "raw_records": {},
+      "declared_prompt_revision": null,
+      "declared_prompt_evidence": null,
+      "archive_run_id": null
+    },
+    {
+      "pass_id": "E3",
+      "label": "E3",
+      "experiment": "E3",
+      "summary": "sources/E3/SUMMARY.json",
+      "reader_summary": "sources/E3/READER_SUMMARY.txt",
+      "episodes": [
+        {
+          "run_id": "E3T1",
+          "episode_id": "E3T1"
+        },
+        {
+          "run_id": "E3T2",
+          "episode_id": "E3T2"
+        },
+        {
+          "run_id": "E3T3_pre",
+          "episode_id": "E3T3_pre"
+        },
+        {
+          "run_id": "E3T3_build",
+          "episode_id": "E3T3_build"
+        },
+        {
+          "run_id": "E3T3_post",
+          "episode_id": "E3T3_post"
+        },
+        {
+          "run_id": "E3T4",
+          "episode_id": "E3T4"
+        }
+      ],
+      "raw_records": {
+        "E3T3_post": "sources/E3/E3T3_post",
+        "E3T4": "sources/E3/E3T4"
+      },
+      "declared_prompt_revision": null,
+      "declared_prompt_evidence": null,
+      "archive_run_id": "V09_E3_20261219_110421_076140"
+    }
+  ]
+}

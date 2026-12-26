@@ -1,0 +1,27 @@
+{
+  "decision": "ACCEPT",
+  "reason": "solution path and proposed additions replayed",
+  "proposal_decisions": [
+    {
+      "name": "Hf3r2",
+      "admissible": true,
+      "inserted": true
+    },
+    {
+      "name": "Hf3s2",
+      "admissible": true,
+      "inserted": true
+    }
+  ],
+  "admitted": [
+    "Hf3r2",
+    "Hf3s2"
+  ],
+  "ks_before_sha256": "f6f5eca5c1772928193f86d9551311d5f29a536c99a5fd7097d30f93670ccf84",
+  "ks_after_sha256": "a1a3eecd6b3a151427d665e6863ce58531c9c343a005355aa612b99db77daefd",
+  "episode_controls": {
+    "construction_allowed": true,
+    "proposal_allowed": true,
+    "insertion_allowed": true
+  }
+}

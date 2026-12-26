@@ -1,0 +1,32 @@
+{
+  "automatic_retries": 0,
+  "codex_version": "codex-cli 0.156.0",
+  "command": [
+    "C:\\Users\\telcs\\AppData\\Roaming\\npm\\codex.cmd",
+    "exec",
+    "--skip-git-repo-check",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--model",
+    "gpt-5.6-terra",
+    "-c",
+    "model_reasoning_effort=\"medium\"",
+    "--output-schema",
+    "E:\\__bt26_2\\AI_papers\\Paper4_NEW\\P4_ENVELOPE_v09r3_F3_PROMPT_CLARIFICATION\\runs\\V09_E1_20261219_113255_145596\\11\\OUTPUT.schema.json",
+    "--output-last-message",
+    "E:\\__bt26_2\\AI_papers\\Paper4_NEW\\P4_ENVELOPE_v09r3_F3_PROMPT_CLARIFICATION\\runs\\V09_E1_20261219_113255_145596\\11\\FINAL_MESSAGE.txt",
+    "<STDIN>"
+  ],
+  "cwd_policy": "fresh_temporary_directory",
+  "input_transport": "stdin",
+  "proposer_configuration": {
+    "model": "gpt-5.6-terra",
+    "paper_replication": true,
+    "profile": "PAPER",
+    "reasoning_effort": "medium",
+    "selection_source": "interactive_hardcoded"
+  }
+}

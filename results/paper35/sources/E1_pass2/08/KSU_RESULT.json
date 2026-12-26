@@ -1,0 +1,27 @@
+{
+  "decision": "ACCEPT",
+  "reason": "solution path and proposed additions replayed",
+  "proposal_decisions": [
+    {
+      "name": "H_t4_f3_rule",
+      "admissible": true,
+      "inserted": true
+    },
+    {
+      "name": "H_t4_f3_schema",
+      "admissible": true,
+      "inserted": true
+    }
+  ],
+  "admitted": [
+    "H_t4_f3_rule",
+    "H_t4_f3_schema"
+  ],
+  "ks_before_sha256": "99922e1a57ec18986609b16a6a7919b71412b335b343cd8da0a51b0d49ddc3a8",
+  "ks_after_sha256": "64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb",
+  "episode_controls": {
+    "construction_allowed": true,
+    "proposal_allowed": true,
+    "insertion_allowed": true
+  }
+}

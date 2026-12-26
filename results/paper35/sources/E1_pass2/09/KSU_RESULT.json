@@ -1,0 +1,13 @@
+{
+  "decision": "NO_LOCAL_SOLUTION",
+  "reason": "verified local failure under episode controls",
+  "proposal_decisions": [],
+  "admitted": [],
+  "ks_before_sha256": "64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb",
+  "ks_after_sha256": "64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb",
+  "episode_controls": {
+    "construction_allowed": false,
+    "proposal_allowed": false,
+    "insertion_allowed": false
+  }
+}

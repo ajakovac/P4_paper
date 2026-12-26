@@ -1,0 +1,12 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK E3T3  [episode E3T3_post]
+  AA1 -> B2
+  AB1 -> C3
+  BA2 -> C6
+  BB3 -> C12
+  EC3 -> F24
+  CA7 -> ?   [XE3T3]
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=on, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 2dc53df3af817508234847e288490e0baf3fcef0823ed233aec141de8ed7deaf

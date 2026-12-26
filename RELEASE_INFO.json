@@ -1,0 +1,40 @@
+{
+  "release": "P4_ENVELOPE_v10r1",
+  "runtime_version": "v10r1",
+  "parent_release": "P4_ENVELOPE_v09r4_RUN_STATUS",
+  "release_date": "2026-12-25",
+  "change_scope": "Curated historical records; generated 35-episode appendix/archive tables; historical snapshots; new-run provenance and separate two-E1/E2/E3 batching. Scientific rules unchanged.",
+  "checked_protocol_serialization": "KS_CHECKED_V09",
+  "prompt_revision": "v09r3",
+  "prompt_sha256": "58c6912c4761653e4215d14f533e9912028505be307347f8ff9bf3eafcab57f5",
+  "ksu_sha256_unchanged": "790748573a0c91a8e9aaffbe5872b371d96141b67c78cb619344ccfc19038701",
+  "scientific_files_byte_identical_to_v09r3": 65,
+  "scientific_hash_manifest": "SCIENTIFIC_SHA256.json",
+  "historical_results_directory": "results/paper35",
+  "historical_episodes": 35,
+  "historical_complete_raw_records": 13,
+  "historical_summary_only_records": 22,
+  "live_model_calls_for_validation": 0,
+  "archive_curated_on": "2026-12-25",
+  "publication_status": "Prepared locally; not uploaded to GitHub by this session.",
+  "native_windows_spyder_validation": "Not performed; offline simulated IDE/discovery tests and Git checkout validation only.",
+  "automatic_retries": 0,
+  "curriculum_state_policy": "Actual KSU state; stop each E1/E3 pass on uncontained rejection; fixed E2 state; no repair or later-checkpoint substitution.",
+  "exit_codes": {
+    "0": "completed under episode policy",
+    "1": "unexpected Python error",
+    "2": "package/configuration/selection problem",
+    "4": "scientific KSU rejection outside contained control",
+    "5": "client/model/transport failure",
+    "130": "interrupted"
+  },
+  "local_unit_tests_passed": 85,
+  "archived_episodes_replayed_unchanged": 13,
+  "preserved_source_files_checked": 309,
+  "git_line_ending_checkouts_checked": [
+    "core.autocrlf=false",
+    "core.autocrlf=true"
+  ],
+  "table_pdf_pages": 1,
+  "table_pdf_links": 37
+}

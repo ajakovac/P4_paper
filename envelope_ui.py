@@ -1,5 +1,6 @@
 """Interactive launchers. Uses the current Python interpreter and paths relative to this file."""
 import json
+import builtins
 from pathlib import Path
 import subprocess
 import sys
@@ -8,11 +9,28 @@ import traceback
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / 'runner'))
 from runner import run_envelope as backend
+from codex_client import choose_codex
+
+
+def interactive_shell():
+    """Detect an active IPython/Spyder shell without importing IPython."""
+    getter = getattr(builtins, 'get_ipython', None)
+    if getter is None:
+        getter = getattr(sys.modules.get('IPython'), 'get_ipython', None)
+    return callable(getter) and getter() is not None
+
+
+def launch(action=None):
+    """Keep terminal exit codes; return the code normally inside Spyder/IPython."""
+    rc = entry(action)
+    if not interactive_shell():
+        raise SystemExit(rc)
+    return rc
 
 
 def show_errors(root=None):
     root = Path(root) if root else ROOT
-    files = sorted((root / 'runs').glob('V09_*/*/POST_ENVELOPE.json'),
+    files = sorted((root / 'runs').glob('**/POST_ENVELOPE.json'),
                    key=lambda p: p.stat().st_mtime, reverse=True)
     for path in files:
         try:
@@ -42,6 +60,16 @@ def choose_episode():
 
 
 def run_action(action):
+    if action == 'paper-results':
+        from BUILD_PAPER_RESULTS import main as build_table
+        return build_table([])
+    if action == 'paper-check':
+        from CHECK_PAPER_ARCHIVE import main as check_archive
+        return check_archive()
+    if action == 'client':
+        selected = choose_codex()
+        print('Codex selected: ' + selected if selected else 'Codex selection cancelled.')
+        return 0 if selected else 2
     if action == 'display':
         backend.DISPLAY_MODE='full' if backend.DISPLAY_MODE=='short' else 'short'
         print('Task output:',backend.DISPLAY_MODE)
@@ -73,20 +101,19 @@ def run_action(action):
     if isinstance(action, tuple):
         return backend.experiment(action[1], action[2])
     if action == 'all':
-        for group in ('E1', 'E2', 'E3'):
-            rc = backend.experiment(group)
-            if rc:
-                return rc
-        return 0
+        return backend.all_experiments()
+    if action == 'paper35':
+        return backend.paper35()
     return backend.experiment(action)
 
 
 def menu():
     options = {'1': 'check', '2': 'tests', '3': 'health', '4': 'E1',
                '5': 'E2', '6': 'E3', '7': 'one', '8': 'all',
-               '9': 'errors', 'm': 'model', 'v': 'display'}
+               '9': 'errors', 'm': 'model', 'v': 'display', 'c': 'client',
+               't': 'paper-results', 'a': 'paper-check', 'p': 'paper35'}
     while True:
-        print('\nP4 ENVELOPE — interactive Python launcher')
+        print('\nP4 ENVELOPE v10r1 — interactive Python launcher')
         cfg = backend.transport.ACTIVE_PROPOSER_CONFIG
         print('Model: ' + (f"{cfg['model']} / {cfg['reasoning_effort']}" if cfg else 'select before first model call'))
         print('  1  Check package       2  Run local tests')
@@ -94,7 +121,11 @@ def menu():
         print('  5  E2 controls         6  Full E3 curriculum')
         print('  7  One episode         8  All experiments')
         print('  9  Show latest error   M  Select/change model')
+        print('  C  Select Codex executable (if it is not found automatically)')
         print('  V  Toggle short/full task output (current: '+backend.DISPLAY_MODE+')')
+        print('  T  Rebuild historical paper table (offline)')
+        print('  A  Check paper archive and replay its 13 raw records (offline)')
+        print('  P  NEW 35-episode sequence: two E1 passes, E2 and E3 (live)')
         print('  0  Exit')
         choice = input('Choice: ').strip().lower()
         if choice in ('0', 'q', 'exit'):
@@ -114,8 +145,15 @@ def menu():
 def entry(action=None):
     rc = 0
     try:
+        origins=(Path(backend.__file__).resolve().parents[1],
+                 Path(backend.transport.__file__).resolve().parents[1],
+                 Path(backend.ksu.__file__).resolve().parents[1])
+        if any(origin != ROOT for origin in origins):
+            print('Spyder has modules from another envelope folder loaded.')
+            print('Restart the kernel, then run the launcher from this release.')
+            return 2
         # Main root launcher also accepts the existing command-line arguments.
-        if action is None and len(sys.argv) > 1:
+        if action is None and len(sys.argv) > 1 and not interactive_shell():
             rc = backend.main()
         else:
             rc = menu() if action is None else run_action(action)
@@ -126,9 +164,4 @@ def entry(action=None):
         print(f'Failed: {exc}')
         traceback.print_exc()
         rc = 1
-    if action is not None and sys.stdin.isatty():
-        try:
-            input('\nPress Enter to close...')
-        except (EOFError, KeyboardInterrupt):
-            pass
     return rc

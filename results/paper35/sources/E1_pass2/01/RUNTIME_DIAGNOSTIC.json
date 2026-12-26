@@ -1,0 +1,9 @@
+{
+  "codex_environment_probe_seconds": 0.297,
+  "codex_execution_seconds": 12.562,
+  "execute_request_total_seconds": 12.969,
+  "initial_audit_seconds": 0.031,
+  "parse_validation_seconds": 0.016,
+  "post_files_seconds": 0.0,
+  "request_setup_seconds": 0.016
+}

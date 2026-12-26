@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "protocol": true
+  },
+  "codex_exit_code": 0,
+  "final_message_present": true,
+  "final_message_sha256": "241c777149e53441d922b04cc0c3a36def57515fac61f6a0085d6ea74ab83bb3",
+  "name": "E3T3_post",
+  "parse_status": "JSON_OK",
+  "stderr_sha256": "e9b8f76b8f989706f3fa450b09ee70bf0759a7d65478fc5d90593e7fcbcc15d9",
+  "stdout_sha256": "9298f2eb6ff76eea076df0d6808ebc97581c67773d898700f8efff0a8f07f317",
+  "transport_status": "READY_FOR_REVIEW"
+}

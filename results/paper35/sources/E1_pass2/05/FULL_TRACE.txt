@@ -1,0 +1,67 @@
+
+RESULT T1_4
+  Proposer answer: X1_4 = A1B2
+  Proposed route: F3(T1_4,U14C)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: K1, K2
+  Persistent KS: updated
+
+CHECKED SOLUTION TRACE
+  1. REFERENCE_DOMAIN(U14C, 1, U14A, U14B) -> A1,A2,A3
+  2. RESIDUAL(U14C, 1) -> A1
+  3. REFERENCE_DOMAIN(U14C, 2, U14A, U14B) -> B1,B2,B3
+  4. RESIDUAL(U14C, 2) -> B2
+  5. PAIR(A1, B2) -> A1B2
+  6. BIND(X1_4) -> A1B2
+
+PROPOSED KS ADDITIONS
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "",
+    "formation_kind": "positional_projection",
+    "input_type": "",
+    "kind": "schema",
+    "output_type": "",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "1",
+    "structure_arity": "2",
+    "structure_constructor": "Pair",
+    "uses_procedure": "PROJECT"
+  },
+  "name": "K1"
+}
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "",
+    "formation_kind": "positional_projection",
+    "input_type": "",
+    "kind": "schema",
+    "output_type": "",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "2",
+    "structure_arity": "2",
+    "structure_constructor": "Pair",
+    "uses_procedure": "PROJECT"
+  },
+  "name": "K2"
+}
+
+KSU PROPOSAL DECISIONS
+[
+  {
+    "name": "K1",
+    "admissible": true,
+    "inserted": true
+  },
+  {
+    "name": "K2",
+    "admissible": true,
+    "inserted": true
+  }
+]

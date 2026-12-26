@@ -1,0 +1,99 @@
+{
+  "binding": {
+    "unknown": "X3",
+    "value": "A5V7"
+  },
+  "outcome": "SOLUTION",
+  "proposals": [
+    {
+      "description": {
+        "associated_relation": "",
+        "component_mode": "",
+        "formation_kind": "",
+        "input_type": "Stream(Pair(tau_A,tau_V))",
+        "kind": "rule",
+        "output_type": "Pair(tau_A,tau_V)",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "",
+        "structure_arity": "",
+        "structure_constructor": "",
+        "uses_procedure": "F4"
+      },
+      "name": "T3_F4_rule"
+    },
+    {
+      "description": {
+        "associated_relation": "",
+        "component_mode": "",
+        "formation_kind": "",
+        "input_type": "Stream(Pair(tau_A,tau_V))",
+        "kind": "schema",
+        "output_type": "Pair(tau_A,tau_V)",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "",
+        "structure_arity": "",
+        "structure_constructor": "",
+        "uses_procedure": "F4"
+      },
+      "name": "T3_F4_schema"
+    }
+  ],
+  "protocol": "KS_CHECKED_V09",
+  "route": "F4(T3,U7)",
+  "task_id": "T3",
+  "trace": [
+    {
+      "args": [
+        "U7",
+        "1",
+        "RA1"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "A5"
+    },
+    {
+      "args": [
+        "U7",
+        "2",
+        "RVdown"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "V7"
+    },
+    {
+      "args": [
+        "A5",
+        "V7"
+      ],
+      "op": "PAIR",
+      "result": "A5V7"
+    },
+    {
+      "args": [
+        "U7",
+        "1",
+        "RA1"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "A5"
+    },
+    {
+      "args": [
+        "U7",
+        "2",
+        "RVdown"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "V7"
+    },
+    {
+      "args": [
+        "X3"
+      ],
+      "op": "BIND",
+      "result": "A5V7"
+    }
+  ]
+}

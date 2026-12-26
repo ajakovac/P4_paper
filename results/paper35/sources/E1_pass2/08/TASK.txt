@@ -1,0 +1,12 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK T4
+  U8 = [A1V2, A2V1, A3V3]
+  U9 = [A3V1, A1V3, A2V2]
+  U10 = [A1V3, A2V1, ?]
+  UNKNOWN: X4 at U10/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 99922e1a57ec18986609b16a6a7919b71412b335b343cd8da0a51b0d49ddc3a8

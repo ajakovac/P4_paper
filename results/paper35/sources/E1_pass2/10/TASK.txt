@@ -1,0 +1,12 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK T5
+  U11 = [A1V7, A2V6, A3V5]
+  U12 = [A3V6, A1V5, A2V4]
+  U13 = [A1V5, A2V4, ?]
+  UNKNOWN: X5 at U13/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - COMPONENT_RELATION(U13, component 2, RVdown)
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb

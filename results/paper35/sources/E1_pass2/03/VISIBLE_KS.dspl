@@ -1,0 +1,135 @@
+AT U1 I0 V1
+AT U1 I1 V2
+AT U1 I2 V3
+AT U1_1 I0 V4
+AT U1_1 I1 V3
+AT U1_1 I2 V2
+CONSTRAINT SAME_RELATION_SUCCESSIVE C1 U1
+CONSTRAINT SAME_RELATION_SUCCESSIVE C1_1 U1_1
+EDGE V0 R0 V0 1
+EDGE V0 R1 V1 1
+EDGE V1 R0 V1 1
+EDGE V1 R1 V2 1
+EDGE V1 R2 V0 1
+EDGE V2 R0 V2 1
+EDGE V2 R1 V3 1
+EDGE V2 R2 V1 1
+EDGE V3 R0 V3 1
+EDGE V3 R1 V4 1
+EDGE V3 R2 V2 1
+EDGE V4 R0 V4 1
+EDGE V4 R1 V5 1
+EDGE V4 R2 V3 1
+EDGE V5 R0 V5 1
+EDGE V5 R2 V4 1
+ENTITY CX1
+ENTITY I0
+ENTITY I1
+ENTITY I2
+ENTITY I3
+ENTITY P1
+ENTITY P2
+ENTITY Q1
+ENTITY Q2
+ENTITY R0
+ENTITY R1
+ENTITY R2
+ENTITY T1
+ENTITY T1_1
+ENTITY U1
+ENTITY U1_1
+ENTITY V0
+ENTITY V1
+ENTITY V2
+ENTITY V3
+ENTITY V4
+ENTITY V5
+INVERSE R1 R2
+POSITION_NEXT I0 I1
+POSITION_NEXT I1 I2
+POSITION_NEXT I2 I3
+QUALIFY CX1 base_type tau_V
+QUALIFY CX1 distinguishes_type tau_V
+QUALIFY CX1 kind context
+QUALIFY CX1 member V0
+QUALIFY CX1 member V1
+QUALIFY CX1 member V2
+QUALIFY CX1 member V3
+QUALIFY CX1 member V4
+QUALIFY CX1 member V5
+QUALIFY CX1 type tau_CX
+QUALIFY I0 type tau_I
+QUALIFY I1 type tau_I
+QUALIFY I2 type tau_I
+QUALIFY I3 type tau_I
+QUALIFY P1 associated_relation R1
+QUALIFY P1 input_type Stream(tau_V)
+QUALIFY P1 kind rule
+QUALIFY P1 output_type tau_V
+QUALIFY P1 proposal_source true
+QUALIFY P1 status verified
+QUALIFY P1 uses_procedure F0
+QUALIFY P2 associated_relation R1
+QUALIFY P2 input_type Stream(tau_V)
+QUALIFY P2 kind schema
+QUALIFY P2 output_type tau_V
+QUALIFY P2 proposal_source true
+QUALIFY P2 status supported
+QUALIFY P2 uses_procedure F0
+QUALIFY Q1 associated_relation R2
+QUALIFY Q1 input_type Stream(tau_V)
+QUALIFY Q1 kind rule
+QUALIFY Q1 output_type tau_V
+QUALIFY Q1 proposal_source true
+QUALIFY Q1 status verified
+QUALIFY Q1 uses_procedure F0
+QUALIFY Q2 associated_relation R2
+QUALIFY Q2 input_type Stream(tau_V)
+QUALIFY Q2 kind schema
+QUALIFY Q2 output_type tau_V
+QUALIFY Q2 proposal_source true
+QUALIFY Q2 status supported
+QUALIFY Q2 uses_procedure F0
+QUALIFY R0 functional true
+QUALIFY R0 kind relation
+QUALIFY R0 reflexive true
+QUALIFY R0 type tau_R
+QUALIFY R1 functional true
+QUALIFY R1 kind relation
+QUALIFY R1 type tau_R
+QUALIFY R2 functional true
+QUALIFY R2 kind relation
+QUALIFY R2 type tau_R
+QUALIFY T1 available_relation R0
+QUALIFY T1 available_relation R1
+QUALIFY T1 available_relation R2
+QUALIFY T1 constraint C1
+QUALIFY T1 context CX1
+QUALIFY T1 input U1
+QUALIFY T1 kind task
+QUALIFY T1_1 available_relation R0
+QUALIFY T1_1 available_relation R1
+QUALIFY T1_1 available_relation R2
+QUALIFY T1_1 constraint C1_1
+QUALIFY T1_1 context CX1
+QUALIFY T1_1 input U1_1
+QUALIFY T1_1 kind task
+QUALIFY U1 kind stream
+QUALIFY U1 type Stream(tau_V)
+QUALIFY U1_1 kind stream
+QUALIFY U1_1 type Stream(tau_V)
+QUALIFY V0 type tau_V
+QUALIFY V1 type tau_V
+QUALIFY V2 type tau_V
+QUALIFY V3 type tau_V
+QUALIFY V4 type tau_V
+QUALIFY V5 type tau_V
+RTYPE R0 tau_V tau_V
+RTYPE R1 tau_V tau_V
+RTYPE R2 tau_V tau_V
+TYPE tau_CX
+TYPE tau_I
+TYPE tau_R
+TYPE tau_V
+UNKNOWN_AT T1 X1 U1 I3 tau_V
+UNKNOWN_AT T1_1 X1_1 U1_1 I3 tau_V

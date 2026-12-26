@@ -1,0 +1,21 @@
+{
+  "decision": "ACCEPT",
+  "reason": "solution path and proposed additions replayed",
+  "proposal_decisions": [
+    {
+      "name": "H_t5_construct",
+      "admissible": true,
+      "inserted": true
+    }
+  ],
+  "admitted": [
+    "H_t5_construct"
+  ],
+  "ks_before_sha256": "64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb",
+  "ks_after_sha256": "54828613b32edb9255589aa228ebed7a121a94ffa8d258167ef35282883034d1",
+  "episode_controls": {
+    "construction_allowed": true,
+    "proposal_allowed": true,
+    "insertion_allowed": true
+  }
+}

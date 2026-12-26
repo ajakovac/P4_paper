@@ -1,0 +1,9 @@
+
+RESULT T2
+  Proposer answer: X2 = A2B4
+  Proposed route: F3(T2,U4)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Hf3r2, Hf3s2
+  Persistent KS: updated

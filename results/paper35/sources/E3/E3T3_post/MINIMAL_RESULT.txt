@@ -1,0 +1,9 @@
+
+RESULT E3T3_post
+  Proposer answer: XE3T3 = D28
+  Proposed route: E3_REUSE(E3T3,P_E3T3_HC)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: none
+  Persistent KS: unchanged

@@ -1,5 +1,5 @@
 """Interactive Python launcher; run from any working directory."""
-from envelope_ui import entry
+from envelope_ui import launch
 
 if __name__ == "__main__":
-    raise SystemExit(entry(('episode', 'E2', 'E2T2')))
+    EXIT_CODE = launch(('episode', 'E2', 'E2T2'))

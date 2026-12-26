@@ -1,0 +1,13 @@
+{
+  "decision": "REJECT",
+  "reason": "local solution exists",
+  "proposal_decisions": [],
+  "admitted": [],
+  "ks_before_sha256": "54828613b32edb9255589aa228ebed7a121a94ffa8d258167ef35282883034d1",
+  "ks_after_sha256": "54828613b32edb9255589aa228ebed7a121a94ffa8d258167ef35282883034d1",
+  "episode_controls": {
+    "construction_allowed": true,
+    "proposal_allowed": true,
+    "insertion_allowed": true
+  }
+}

@@ -1,0 +1,63 @@
+
+RESULT T1_3
+  Proposer answer: X1_3 = V6
+  Proposed route: F0(U1_3,RVdown)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Hnew1, Hnew2
+  Persistent KS: updated
+
+CHECKED SOLUTION TRACE
+  1. RELATION_COMPLETION(U1_3, 0, RVdown) -> V6
+  2. BIND(X1_3) -> V6
+
+PROPOSED KS ADDITIONS
+{
+  "description": {
+    "associated_relation": "RVdown",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "Stream(tau_V)",
+    "kind": "rule",
+    "output_type": "tau_V",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": "F0"
+  },
+  "name": "Hnew1"
+}
+{
+  "description": {
+    "associated_relation": "RVdown",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "Stream(tau_V)",
+    "kind": "schema",
+    "output_type": "tau_V",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": "F0"
+  },
+  "name": "Hnew2"
+}
+
+KSU PROPOSAL DECISIONS
+[
+  {
+    "name": "Hnew1",
+    "admissible": true,
+    "inserted": true
+  },
+  {
+    "name": "Hnew2",
+    "admissible": true,
+    "inserted": true
+  }
+]

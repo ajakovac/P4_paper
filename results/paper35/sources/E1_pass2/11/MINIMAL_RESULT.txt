@@ -1,0 +1,8 @@
+
+RESULT T6_post
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: REJECT
+  Reason: local solution exists
+  No solution accepted for this episode.
+  Admitted KS elements: none
+  Persistent KS: unchanged

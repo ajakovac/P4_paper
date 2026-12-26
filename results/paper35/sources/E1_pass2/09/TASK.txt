@@ -1,0 +1,12 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK T6  [episode T6_pre]
+  U14 = [A1V1, A2V3, A3V2]
+  U15 = [A2V2, A3V1, A4V3]
+  U16 = [A3V3, A4V1, ?]
+  UNKNOWN: X6 at U16/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - COMPONENT_RELATION(U16, component 1, RA1)
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb

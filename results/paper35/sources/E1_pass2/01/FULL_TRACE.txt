@@ -1,0 +1,63 @@
+
+RESULT T1
+  Proposer answer: X1 = V4
+  Proposed route: F0(U1,R1)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: P1, P2
+  Persistent KS: updated
+
+CHECKED SOLUTION TRACE
+  1. RELATION_COMPLETION(U1, 0, R1) -> V4
+  2. BIND(X1) -> V4
+
+PROPOSED KS ADDITIONS
+{
+  "description": {
+    "associated_relation": "R1",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "Stream(tau_V)",
+    "kind": "rule",
+    "output_type": "tau_V",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": "F0"
+  },
+  "name": "P1"
+}
+{
+  "description": {
+    "associated_relation": "R1",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "Stream(tau_V)",
+    "kind": "schema",
+    "output_type": "tau_V",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": "F0"
+  },
+  "name": "P2"
+}
+
+KSU PROPOSAL DECISIONS
+[
+  {
+    "name": "P1",
+    "admissible": true,
+    "inserted": true
+  },
+  {
+    "name": "P2",
+    "admissible": true,
+    "inserted": true
+  }
+]

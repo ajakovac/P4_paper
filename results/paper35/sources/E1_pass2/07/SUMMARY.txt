@@ -1,0 +1,5 @@
+name=07
+exit_code=0
+parse=JSON_OK
+transport=READY_FOR_REVIEW
+protocol=True

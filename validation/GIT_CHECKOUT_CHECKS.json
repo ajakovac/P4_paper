@@ -1,0 +1,38 @@
+[
+  {
+    "autocrlf": "false",
+    "command": "python CHECK_PACKAGE.py",
+    "exit_code": 0,
+    "last_output": "Package integrity: PASS"
+  },
+  {
+    "autocrlf": "false",
+    "command": "python BUILD_PAPER_RESULTS.py --check",
+    "exit_code": 0,
+    "last_output": "No model call. Historical outcomes and metadata were not replaced."
+  },
+  {
+    "autocrlf": "false",
+    "command": "python CHECK_PAPER_ARCHIVE.py",
+    "exit_code": 0,
+    "last_output": "No model call. Original responses, decisions and KS states are unchanged."
+  },
+  {
+    "autocrlf": "true",
+    "command": "python CHECK_PACKAGE.py",
+    "exit_code": 0,
+    "last_output": "Package integrity: PASS"
+  },
+  {
+    "autocrlf": "true",
+    "command": "python BUILD_PAPER_RESULTS.py --check",
+    "exit_code": 0,
+    "last_output": "No model call. Historical outcomes and metadata were not replaced."
+  },
+  {
+    "autocrlf": "true",
+    "command": "python CHECK_PAPER_ARCHIVE.py",
+    "exit_code": 0,
+    "last_output": "No model call. Original responses, decisions and KS states are unchanged."
+  }
+]

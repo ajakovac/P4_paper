@@ -1,0 +1,64 @@
+{
+  "binding": {
+    "unknown": "X1_2",
+    "value": "V2"
+  },
+  "outcome": "SOLUTION",
+  "proposals": [
+    {
+      "description": {
+        "associated_relation": "RVup",
+        "component_mode": "",
+        "formation_kind": "",
+        "input_type": "Stream(tau_V)",
+        "kind": "rule",
+        "output_type": "tau_V",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "",
+        "structure_arity": "",
+        "structure_constructor": "",
+        "uses_procedure": "F0"
+      },
+      "name": "N1"
+    },
+    {
+      "description": {
+        "associated_relation": "RVup",
+        "component_mode": "",
+        "formation_kind": "",
+        "input_type": "Stream(tau_V)",
+        "kind": "schema",
+        "output_type": "tau_V",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "",
+        "structure_arity": "",
+        "structure_constructor": "",
+        "uses_procedure": "F0"
+      },
+      "name": "N2"
+    }
+  ],
+  "protocol": "KS_CHECKED_V09",
+  "route": "F0(U1_2,RVup)",
+  "task_id": "T1_2",
+  "trace": [
+    {
+      "args": [
+        "U1_2",
+        "0",
+        "RVup"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "V2"
+    },
+    {
+      "args": [
+        "X1_2"
+      ],
+      "op": "BIND",
+      "result": "V2"
+    }
+  ]
+}

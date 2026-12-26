@@ -1,0 +1,67 @@
+
+RESULT T2
+  Proposer answer: X2 = A2B4
+  Proposed route: F3(T2,U4)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Hf3r2, Hf3s2
+  Persistent KS: updated
+
+CHECKED SOLUTION TRACE
+  1. REFERENCE_DOMAIN(U4, 1, U2, U3) -> A1,A2,A3,A4
+  2. RESIDUAL(U4, 1) -> A2
+  3. REFERENCE_DOMAIN(U4, 2, U2, U3) -> B1,B2,B3,B4
+  4. RESIDUAL(U4, 2) -> B4
+  5. PAIR(A2, B4) -> A2B4
+  6. BIND(X2) -> A2B4
+
+PROPOSED KS ADDITIONS
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "all_once",
+    "formation_kind": "",
+    "input_type": "Stream(Pair(tau_A,tau_B))",
+    "kind": "rule",
+    "output_type": "Pair(tau_A,tau_B)",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "2",
+    "structure_constructor": "",
+    "uses_procedure": "F3"
+  },
+  "name": "Hf3r2"
+}
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "all_once",
+    "formation_kind": "",
+    "input_type": "Stream(Pair(tau_A,tau_B))",
+    "kind": "schema",
+    "output_type": "Pair(tau_A,tau_B)",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "2",
+    "structure_constructor": "",
+    "uses_procedure": "F3"
+  },
+  "name": "Hf3s2"
+}
+
+KSU PROPOSAL DECISIONS
+[
+  {
+    "name": "Hf3r2",
+    "admissible": true,
+    "inserted": true
+  },
+  {
+    "name": "Hf3s2",
+    "admissible": true,
+    "inserted": true
+  }
+]

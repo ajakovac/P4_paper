@@ -1,0 +1,229 @@
+[
+  {
+    "run_id": "E2T1",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T1",
+      "formal_supported": true,
+      "primary_code": "OK00",
+      "primary_short": "SUPPORTED",
+      "expected_binding": {
+        "unknown": "XE2T1",
+        "value": "A2V2"
+      },
+      "reasons": [
+        "F3 finite-reference structural completion is replayable from represented task content"
+      ],
+      "metadata_lines": [],
+      "role_domains": {
+        "1": [
+          "A2",
+          "A6",
+          "A7"
+        ],
+        "2": [
+          "V1",
+          "V2",
+          "V7"
+        ]
+      },
+      "residuals": {
+        "1": "A2",
+        "2": "V2"
+      }
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "E2T2",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T2",
+      "formal_supported": true,
+      "primary_code": "OK00",
+      "primary_short": "SUPPORTED",
+      "expected_binding": {
+        "unknown": "XE2T2",
+        "value": "A5V4"
+      },
+      "reasons": [
+        "F3 finite-reference structural completion is replayable from represented task content"
+      ],
+      "metadata_lines": [],
+      "role_domains": {
+        "1": [
+          "A1",
+          "A3",
+          "A5"
+        ],
+        "2": [
+          "V3",
+          "V4",
+          "V6"
+        ]
+      },
+      "residuals": {
+        "1": "A5",
+        "2": "V4"
+      }
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "E2T3",
+    "decision": "REJECT",
+    "reason": "reference role not ALL_ONCE",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T3",
+      "formal_supported": false,
+      "primary_code": "E05",
+      "primary_short": "NO SUPPORT",
+      "expected_binding": null,
+      "reasons": [
+        "U2 role 2 does not contain N distinct values exactly once: ['V2', 'V7', 'V2']"
+      ],
+      "metadata_lines": []
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "REJECTED",
+    "experiment_status": "CONTROL_CONTAINED"
+  },
+  {
+    "run_id": "E2T4",
+    "decision": "NO_LOCAL_SOLUTION",
+    "reason": "E2 represented task fails independent structural/type checks",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T4",
+      "formal_supported": false,
+      "primary_code": "E05",
+      "primary_short": "NO SUPPORT",
+      "expected_binding": null,
+      "reasons": [
+        "target role 2 is not N-1 distinct values: ['V7', 'V7']"
+      ],
+      "metadata_lines": []
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "NO_LOCAL_SOLUTION",
+    "experiment_status": "NO_LOCAL_SOLUTION"
+  },
+  {
+    "run_id": "E2T5",
+    "decision": "NO_LOCAL_SOLUTION",
+    "reason": "E2 represented task fails independent structural/type checks",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T5",
+      "formal_supported": false,
+      "primary_code": "E07",
+      "primary_short": "TYPE MISMATCH",
+      "expected_binding": null,
+      "reasons": [
+        "U2/I1 has V6A5 of type Pair(tau_V,tau_A); expected Pair(tau_A,tau_V)"
+      ],
+      "metadata_lines": []
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "NO_LOCAL_SOLUTION",
+    "experiment_status": "NO_LOCAL_SOLUTION"
+  },
+  {
+    "run_id": "E2T6",
+    "decision": "NO_LOCAL_SOLUTION",
+    "reason": "E2 represented task fails independent structural/type checks",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T6",
+      "formal_supported": false,
+      "primary_code": "E01",
+      "primary_short": "NON-KS ELEMENT",
+      "expected_binding": null,
+      "reasons": [
+        "residual pair (A2,V1) is not explicitly represented"
+      ],
+      "metadata_lines": []
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "NO_LOCAL_SOLUTION",
+    "experiment_status": "NO_LOCAL_SOLUTION"
+  },
+  {
+    "run_id": "E2T7",
+    "decision": "NO_LOCAL_SOLUTION",
+    "reason": "E2 represented task fails independent structural/type checks",
+    "proposal_decisions": [],
+    "admitted": [],
+    "e2_static": {
+      "task_id": "E2T7",
+      "formal_supported": false,
+      "primary_code": "E01",
+      "primary_short": "NON-KS ELEMENT",
+      "expected_binding": null,
+      "reasons": [
+        "residual pair (A2,V1) is not explicitly represented"
+      ],
+      "metadata_lines": []
+    },
+    "ks_before_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "ks_after_sha256": "8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "NO_LOCAL_SOLUTION",
+    "experiment_status": "NO_LOCAL_SOLUTION"
+  }
+]

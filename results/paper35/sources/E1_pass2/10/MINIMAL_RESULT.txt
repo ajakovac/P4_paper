@@ -1,0 +1,9 @@
+
+RESULT T5
+  Proposer answer: X5 = A3V3
+  Proposed route: CONSTRUCT(T5,U13)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: H_t5_construct
+  Persistent KS: updated

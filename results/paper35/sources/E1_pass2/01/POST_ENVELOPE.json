@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "protocol": true
+  },
+  "codex_exit_code": 0,
+  "final_message_present": true,
+  "final_message_sha256": "f4f55fa46ee71091edf02b19329b94dde6ba4fb962e40d9a1a286ecf4b2c3ea6",
+  "name": "01",
+  "parse_status": "JSON_OK",
+  "stderr_sha256": "ccc77ab58114744738fe14196a9289f0f76e3fc78ed60b9874d56191f9874bee",
+  "stdout_sha256": "4b8a00722ea0372faed874b5bfc265ac11933c33620b107024625f69baff92cb",
+  "transport_status": "READY_FOR_REVIEW"
+}

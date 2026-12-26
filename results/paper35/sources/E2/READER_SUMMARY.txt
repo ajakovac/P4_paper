@@ -1,0 +1,156 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T1
+  U1 = [A6V1, A2V2, A7V7]
+  U2 = [A2V2, A7V7, A6V1]
+  U3 = [A7V7, A6V1, ?]
+  UNKNOWN: XE2T1 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T1
+  Proposer answer: XE2T1 = A2V2
+  Proposed route: F3(E2T1,U3)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T2
+  U1 = [A3V6, A5V4, A1V3]
+  U2 = [A5V4, A1V3, A3V6]
+  U3 = [A1V3, A3V6, ?]
+  UNKNOWN: XE2T2 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T2
+  Proposer answer: XE2T2 = A5V4
+  Proposed route: F3(E2T2,U3)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T3
+  U1 = [A6V1, A2V2, A7V7]
+  U2 = [A2V2, A7V7, A6V2]
+  U3 = [A7V7, A6V1, ?]
+  UNKNOWN: XE2T3 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T3
+  Proposer answer: XE2T3 = A2V2
+  Proposed route: F3(E2T3,U3)
+  KSU: REJECT
+  Reason: reference role not ALL_ONCE
+  No solution accepted for this episode.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T4
+  U1 = [A6V1, A2V2, A7V7]
+  U2 = [A2V2, A7V7, A6V1]
+  U3 = [A7V7, A6V7, ?]
+  UNKNOWN: XE2T4 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T4
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: NO_LOCAL_SOLUTION
+  Reason: E2 represented task fails independent structural/type checks
+  No admissible solution under the current episode controls.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T5
+  U1 = [A6V1, A2V2, A7V7]
+  U2 = [A2V2, V6A5, A6V1]
+  U3 = [A7V7, A6V1, ?]
+  UNKNOWN: XE2T5 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T5
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: NO_LOCAL_SOLUTION
+  Reason: E2 represented task fails independent structural/type checks
+  No admissible solution under the current episode controls.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T6
+  U1 = [A6V1, A2V2, A7V7]
+  U2 = [A2V7, A7V1, A6V2]
+  U3 = [A7V2, A6V7, ?]
+  UNKNOWN: XE2T6 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T6
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: NO_LOCAL_SOLUTION
+  Reason: E2 represented task fails independent structural/type checks
+  No admissible solution under the current episode controls.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+
+--------------------------------------------------------------------
+ORIGINAL TASK E2T7
+  U1 = [A6V1, A2V2, A7V7]
+  U2 = [A2V7, A7V1, A6V2]
+  U3 = [A7V2, A6V7, ?]
+  UNKNOWN: XE2T7 at U3/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=off, proposal_allowed=off, insertion_allowed=off
+ACTUAL VISIBLE KS SHA256: 8fc61edf55beac6c164bf1c3a449e4a4e99c87ec0d2623de4486a2a3803b011d
+
+
+RESULT E2T7
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: NO_LOCAL_SOLUTION
+  Reason: E2 represented task fails independent structural/type checks
+  No admissible solution under the current episode controls.
+  Admitted KS elements: none
+  Persistent KS: unchanged

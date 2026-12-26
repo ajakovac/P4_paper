@@ -1,0 +1,67 @@
+
+RESULT T3
+  Proposer answer: X3 = A5V7
+  Proposed route: F4(T3,U7)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: T3_F4_rule, T3_F4_schema
+  Persistent KS: updated
+
+CHECKED SOLUTION TRACE
+  1. RELATION_COMPLETION(U7, 1, RA1) -> A5
+  2. RELATION_COMPLETION(U7, 2, RVdown) -> V7
+  3. PAIR(A5, V7) -> A5V7
+  4. RELATION_COMPLETION(U7, 1, RA1) -> A5
+  5. RELATION_COMPLETION(U7, 2, RVdown) -> V7
+  6. BIND(X3) -> A5V7
+
+PROPOSED KS ADDITIONS
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "Stream(Pair(tau_A,tau_V))",
+    "kind": "rule",
+    "output_type": "Pair(tau_A,tau_V)",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": "F4"
+  },
+  "name": "T3_F4_rule"
+}
+{
+  "description": {
+    "associated_relation": "",
+    "component_mode": "",
+    "formation_kind": "",
+    "input_type": "Stream(Pair(tau_A,tau_V))",
+    "kind": "schema",
+    "output_type": "Pair(tau_A,tau_V)",
+    "parents": [],
+    "procedure_family": "",
+    "selected_position": "",
+    "structure_arity": "",
+    "structure_constructor": "",
+    "uses_procedure": "F4"
+  },
+  "name": "T3_F4_schema"
+}
+
+KSU PROPOSAL DECISIONS
+[
+  {
+    "name": "T3_F4_rule",
+    "admissible": true,
+    "inserted": true
+  },
+  {
+    "name": "T3_F4_schema",
+    "admissible": true,
+    "inserted": true
+  }
+]

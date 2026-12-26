@@ -1,0 +1,151 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "binding": {
+      "additionalProperties": false,
+      "properties": {
+        "unknown": {
+          "type": "string"
+        },
+        "value": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "unknown",
+        "value"
+      ],
+      "type": "object"
+    },
+    "outcome": {
+      "enum": [
+        "SOLUTION",
+        "NO_LOCAL_SOLUTION"
+      ],
+      "type": "string"
+    },
+    "proposals": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "additionalProperties": false,
+            "properties": {
+              "associated_relation": {
+                "type": "string"
+              },
+              "component_mode": {
+                "type": "string"
+              },
+              "formation_kind": {
+                "type": "string"
+              },
+              "input_type": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "output_type": {
+                "type": "string"
+              },
+              "parents": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "procedure_family": {
+                "type": "string"
+              },
+              "selected_position": {
+                "type": "string"
+              },
+              "structure_arity": {
+                "type": "string"
+              },
+              "structure_constructor": {
+                "type": "string"
+              },
+              "uses_procedure": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "kind",
+              "input_type",
+              "output_type",
+              "uses_procedure",
+              "associated_relation",
+              "formation_kind",
+              "structure_constructor",
+              "structure_arity",
+              "selected_position",
+              "procedure_family",
+              "component_mode",
+              "parents"
+            ],
+            "type": "object"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "description"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "protocol": {
+      "enum": [
+        "KS_CHECKED_V09"
+      ],
+      "type": "string"
+    },
+    "route": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "trace": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "args": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "op": {
+            "type": "string"
+          },
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "op",
+          "args",
+          "result"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "protocol",
+    "task_id",
+    "outcome",
+    "route",
+    "binding",
+    "trace",
+    "proposals"
+  ],
+  "type": "object"
+}

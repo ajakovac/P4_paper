@@ -1,0 +1,13 @@
+{
+  "decision": "ACCEPT",
+  "reason": "solution path and proposed additions replayed",
+  "proposal_decisions": [],
+  "admitted": [],
+  "ks_before_sha256": "2dc53df3af817508234847e288490e0baf3fcef0823ed233aec141de8ed7deaf",
+  "ks_after_sha256": "2dc53df3af817508234847e288490e0baf3fcef0823ed233aec141de8ed7deaf",
+  "episode_controls": {
+    "construction_allowed": false,
+    "proposal_allowed": true,
+    "insertion_allowed": false
+  }
+}

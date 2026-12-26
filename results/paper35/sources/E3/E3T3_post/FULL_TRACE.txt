@@ -1,0 +1,72 @@
+
+RESULT E3T3_post
+  Proposer answer: XE3T3 = D28
+  Proposed route: E3_REUSE(E3T3,P_E3T3_HC)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: none
+  Persistent KS: unchanged
+
+CHECKED SOLUTION TRACE
+  1. REUSE(P_E3T3_HC) -> e3_common_argument_composition
+  2. REACHABLE(A) -> A
+  3. Rseq(A) -> B
+  4. Rord(A) -> 1
+  5. MUL_NAT(1, 1) -> 1
+  6. Rord(A) -> 1
+  7. MUL_NAT(1, 1) -> 1
+  8. ADD_NAT(1, 1) -> 2
+  9. LN_TOKEN(B, 2) -> B2
+  10. EXAMPLE(A, A, 1) -> B2
+  11. REACHABLE(A, B) -> B
+  12. Rseq(B) -> C
+  13. Rord(A) -> 1
+  14. MUL_NAT(1, 1) -> 1
+  15. Rord(B) -> 2
+  16. MUL_NAT(2, 1) -> 2
+  17. ADD_NAT(1, 2) -> 3
+  18. LN_TOKEN(C, 3) -> C3
+  19. EXAMPLE(A, B, 1) -> C3
+  20. REACHABLE(A, B) -> B
+  21. Rseq(B) -> C
+  22. Rord(B) -> 2
+  23. MUL_NAT(2, 2) -> 4
+  24. Rord(A) -> 1
+  25. MUL_NAT(1, 2) -> 2
+  26. ADD_NAT(4, 2) -> 6
+  27. LN_TOKEN(C, 6) -> C6
+  28. EXAMPLE(B, A, 2) -> C6
+  29. REACHABLE(B) -> B
+  30. Rseq(B) -> C
+  31. Rord(B) -> 2
+  32. MUL_NAT(2, 3) -> 6
+  33. Rord(B) -> 2
+  34. MUL_NAT(2, 3) -> 6
+  35. ADD_NAT(6, 6) -> 12
+  36. LN_TOKEN(C, 12) -> C12
+  37. EXAMPLE(B, B, 3) -> C12
+  38. REACHABLE(C, D, E) -> E
+  39. Rseq(E) -> F
+  40. Rord(E) -> 5
+  41. MUL_NAT(5, 3) -> 15
+  42. Rord(C) -> 3
+  43. MUL_NAT(3, 3) -> 9
+  44. ADD_NAT(15, 9) -> 24
+  45. LN_TOKEN(F, 24) -> F24
+  46. EXAMPLE(E, C, 3) -> F24
+  47. REACHABLE(A, B, C) -> C
+  48. Rseq(C) -> D
+  49. Rord(C) -> 3
+  50. MUL_NAT(3, 7) -> 21
+  51. Rord(A) -> 1
+  52. MUL_NAT(1, 7) -> 7
+  53. ADD_NAT(21, 7) -> 28
+  54. LN_TOKEN(D, 28) -> D28
+  55. BIND(XE3T3) -> D28
+
+PROPOSED KS ADDITIONS
+  none
+
+KSU PROPOSAL DECISIONS
+[]

@@ -1,0 +1,9 @@
+
+RESULT T4
+  Proposer answer: X4 = A3V2
+  Proposed route: F3(T4,U10)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: H_t4_f3_rule, H_t4_f3_schema
+  Persistent KS: updated

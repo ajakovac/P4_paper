@@ -1,0 +1,11 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1_3
+  U1_3 = [V2, V1, V7, ?]
+  UNKNOWN: X1_3 at U1_3/I3
+TASK LAW(S) / CONSTRAINT(S):
+  - SAME_RELATION_SUCCESSIVE(U1_3)
+AVAILABLE RELATIONS: R0, R1, R2, RVup, RVdown
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: b0c1ae28046339e78e4e6edf76b10814a15fe2e27995c22e16ede6870d4c47bb

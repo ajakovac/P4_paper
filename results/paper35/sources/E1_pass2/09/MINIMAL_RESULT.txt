@@ -1,0 +1,8 @@
+
+RESULT T6_pre
+  Proposer outcome: NO_LOCAL_SOLUTION
+  KSU: NO_LOCAL_SOLUTION
+  Reason: verified local failure under episode controls
+  No admissible solution under the current episode controls.
+  Admitted KS elements: none
+  Persistent KS: unchanged

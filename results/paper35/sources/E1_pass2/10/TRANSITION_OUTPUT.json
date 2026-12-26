@@ -1,0 +1,82 @@
+{
+  "binding": {
+    "unknown": "X5",
+    "value": "A3V3"
+  },
+  "outcome": "SOLUTION",
+  "proposals": [
+    {
+      "description": {
+        "associated_relation": "",
+        "component_mode": "",
+        "formation_kind": "bounded_component_composition",
+        "input_type": "Stream(Pair(tau_A,tau_V))",
+        "kind": "procedure",
+        "output_type": "Pair(tau_A,tau_V)",
+        "parents": [],
+        "procedure_family": "stored_componentwise_reuse",
+        "selected_position": "",
+        "structure_arity": "2",
+        "structure_constructor": "Pair",
+        "uses_procedure": ""
+      },
+      "name": "H_t5_construct"
+    }
+  ],
+  "protocol": "KS_CHECKED_V09",
+  "route": "CONSTRUCT(T5,U13)",
+  "task_id": "T5",
+  "trace": [
+    {
+      "args": [
+        "U13",
+        "1",
+        "U11",
+        "U12"
+      ],
+      "op": "REFERENCE_DOMAIN",
+      "result": "A1,A2,A3"
+    },
+    {
+      "args": [
+        "U13",
+        "1"
+      ],
+      "op": "RESIDUAL",
+      "result": "A3"
+    },
+    {
+      "args": [
+        "U13",
+        "2",
+        "RVdown"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "V3"
+    },
+    {
+      "args": [
+        "A3",
+        "V3"
+      ],
+      "op": "PAIR",
+      "result": "A3V3"
+    },
+    {
+      "args": [
+        "U13",
+        "2",
+        "RVdown"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "V3"
+    },
+    {
+      "args": [
+        "X5"
+      ],
+      "op": "BIND",
+      "result": "A3V3"
+    }
+  ]
+}

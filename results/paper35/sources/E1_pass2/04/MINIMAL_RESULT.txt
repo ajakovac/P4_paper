@@ -1,0 +1,9 @@
+
+RESULT T1_3
+  Proposer answer: X1_3 = V6
+  Proposed route: F0(U1_3,RVdown)
+  KSU: ACCEPT
+  Reason: solution path and proposed additions replayed
+  Solution path: independently checked and accepted.
+  Admitted KS elements: Hnew1, Hnew2
+  Persistent KS: updated

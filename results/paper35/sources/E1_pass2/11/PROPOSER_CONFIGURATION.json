@@ -1,0 +1,7 @@
+{
+  "model": "gpt-5.6-terra",
+  "paper_replication": true,
+  "profile": "PAPER",
+  "reasoning_effort": "medium",
+  "selection_source": "interactive_hardcoded"
+}

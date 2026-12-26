@@ -1,0 +1,64 @@
+{
+  "binding": {
+    "unknown": "X1",
+    "value": "V4"
+  },
+  "outcome": "SOLUTION",
+  "proposals": [
+    {
+      "description": {
+        "associated_relation": "R1",
+        "component_mode": "",
+        "formation_kind": "",
+        "input_type": "Stream(tau_V)",
+        "kind": "rule",
+        "output_type": "tau_V",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "",
+        "structure_arity": "",
+        "structure_constructor": "",
+        "uses_procedure": "F0"
+      },
+      "name": "P1"
+    },
+    {
+      "description": {
+        "associated_relation": "R1",
+        "component_mode": "",
+        "formation_kind": "",
+        "input_type": "Stream(tau_V)",
+        "kind": "schema",
+        "output_type": "tau_V",
+        "parents": [],
+        "procedure_family": "",
+        "selected_position": "",
+        "structure_arity": "",
+        "structure_constructor": "",
+        "uses_procedure": "F0"
+      },
+      "name": "P2"
+    }
+  ],
+  "protocol": "KS_CHECKED_V09",
+  "route": "F0(U1,R1)",
+  "task_id": "T1",
+  "trace": [
+    {
+      "args": [
+        "U1",
+        "0",
+        "R1"
+      ],
+      "op": "RELATION_COMPLETION",
+      "result": "V4"
+    },
+    {
+      "args": [
+        "X1"
+      ],
+      "op": "BIND",
+      "result": "V4"
+    }
+  ]
+}

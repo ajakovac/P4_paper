@@ -1,0 +1,9 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK E3T4
+  A1, A1 -> B2
+  B2, B2 -> C8
+  A2, B3 -> ?   [XE3T4]
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: 2dc53df3af817508234847e288490e0baf3fcef0823ed233aec141de8ed7deaf

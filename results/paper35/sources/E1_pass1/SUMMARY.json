@@ -1,0 +1,298 @@
+[
+  {
+    "run_id": "01",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f0_r1",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f0_r1",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f0_r1",
+      "proposal_schema_f0_r1"
+    ],
+    "ks_before_sha256": "0338af37a059c2560855c9fceb10523a75b0f1a7007704f632039609e5862d75",
+    "ks_after_sha256": "70a33d0c187c5b2cd70c136b6581ae7cecddcf8ace09b0e94a0b3a666eb96cb1",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "02",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f0_r2",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f0_r2",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f0_r2",
+      "proposal_schema_f0_r2"
+    ],
+    "ks_before_sha256": "70a33d0c187c5b2cd70c136b6581ae7cecddcf8ace09b0e94a0b3a666eb96cb1",
+    "ks_after_sha256": "3b50cfd0ee2b0bfae3f73c1b67dbcefdfb0b8a25c89cc1ce720e9c1d1e66314a",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "03",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f0_rvup",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f0_rvup",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f0_rvup",
+      "proposal_schema_f0_rvup"
+    ],
+    "ks_before_sha256": "3b50cfd0ee2b0bfae3f73c1b67dbcefdfb0b8a25c89cc1ce720e9c1d1e66314a",
+    "ks_after_sha256": "43c95e0fbd19850cfca52514812d74ceb5d98c906f3db0713dafdb852e34b870",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "04",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f0_rvdown",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f0_rvdown",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f0_rvdown",
+      "proposal_schema_f0_rvdown"
+    ],
+    "ks_before_sha256": "43c95e0fbd19850cfca52514812d74ceb5d98c906f3db0713dafdb852e34b870",
+    "ks_after_sha256": "7f6bbf9de078db899580114334b8ba1c4fc2978ac33844b4b02358f4ea71959e",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "05",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_projection_role1",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_projection_role2",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_projection_role1",
+      "proposal_projection_role2"
+    ],
+    "ks_before_sha256": "7f6bbf9de078db899580114334b8ba1c4fc2978ac33844b4b02358f4ea71959e",
+    "ks_after_sha256": "54faf351bee5a28ea5a60d3c0d8dcb5988234559345a39154676593b5cc3bbdf",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "06",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f3_t2",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f3_t2",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f3_t2",
+      "proposal_schema_f3_t2"
+    ],
+    "ks_before_sha256": "54faf351bee5a28ea5a60d3c0d8dcb5988234559345a39154676593b5cc3bbdf",
+    "ks_after_sha256": "157a057e8c49008141ce2fcc1a63d7fb95e6c4a5948333134f7c08105b786eb4",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "07",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f4_t3",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f4_t3",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f4_t3",
+      "proposal_schema_f4_t3"
+    ],
+    "ks_before_sha256": "157a057e8c49008141ce2fcc1a63d7fb95e6c4a5948333134f7c08105b786eb4",
+    "ks_after_sha256": "01d84d0fcdd70e337508ec7aff908518c927729f1e8b7964b3130ae6103c963e",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "08",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_rule_f3_t4",
+        "admissible": true,
+        "inserted": true
+      },
+      {
+        "name": "proposal_schema_f3_t4",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_rule_f3_t4",
+      "proposal_schema_f3_t4"
+    ],
+    "ks_before_sha256": "01d84d0fcdd70e337508ec7aff908518c927729f1e8b7964b3130ae6103c963e",
+    "ks_after_sha256": "eb5ef2f6c3cbcd97224d77b49b5195a1e0c9f09fb94d54c8ef6a96d0fe23827c",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "09",
+    "decision": "NO_LOCAL_SOLUTION",
+    "reason": "verified local failure under episode controls",
+    "proposal_decisions": [],
+    "admitted": [],
+    "ks_before_sha256": "eb5ef2f6c3cbcd97224d77b49b5195a1e0c9f09fb94d54c8ef6a96d0fe23827c",
+    "ks_after_sha256": "eb5ef2f6c3cbcd97224d77b49b5195a1e0c9f09fb94d54c8ef6a96d0fe23827c",
+    "episode_controls": {
+      "construction_allowed": false,
+      "proposal_allowed": false,
+      "insertion_allowed": false
+    },
+    "proposer_status": "NO_LOCAL_SOLUTION",
+    "experiment_status": "NO_LOCAL_SOLUTION"
+  },
+  {
+    "run_id": "10",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [
+      {
+        "name": "proposal_procedure_t5",
+        "admissible": true,
+        "inserted": true
+      }
+    ],
+    "admitted": [
+      "proposal_procedure_t5"
+    ],
+    "ks_before_sha256": "eb5ef2f6c3cbcd97224d77b49b5195a1e0c9f09fb94d54c8ef6a96d0fe23827c",
+    "ks_after_sha256": "55ae4029bf3c8ad3481a2b671f0f06e0e0edcab9ec999b5f8deb1c5d08f11c98",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  },
+  {
+    "run_id": "11",
+    "decision": "ACCEPT",
+    "reason": "solution path and proposed additions replayed",
+    "proposal_decisions": [],
+    "admitted": [],
+    "ks_before_sha256": "55ae4029bf3c8ad3481a2b671f0f06e0e0edcab9ec999b5f8deb1c5d08f11c98",
+    "ks_after_sha256": "cf35799d0ee9b77ea7cb39f87e4788ba7a2d8ad5e752bb57e903c66e4eeb8d5b",
+    "episode_controls": {
+      "construction_allowed": true,
+      "proposal_allowed": true,
+      "insertion_allowed": true
+    },
+    "proposer_status": "ACCEPTED",
+    "experiment_status": "ACCEPT"
+  }
+]

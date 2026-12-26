@@ -35,6 +35,43 @@ Allowed reusable descriptions:
 - E3_CONSTRUCT: exactly one procedure with procedure_family and parents. HL parents [Rseq]; HW [Rord,MUL_NAT]; HC/HI [admitted HL name,admitted HW name,ADD_NAT]. Use the lexicographically first admitted name for each family. Families: e3_later_successor_letter, e3_letter_weight, e3_common_argument_composition, e3_independent_argument_composition.
 - F1/E3_REUSE: no new reusable description from reuse alone.
 
+
+F3 description completeness when both persistent Pair projections are already present:
+The component_mode and structure_arity fields are required for EACH proposed
+F3 rule and EACH proposed F3 schema. They are not schema-only attributes.
+Both descriptions must contain component_mode="all_once" and
+structure_arity="2". Do not leave either field empty in an F3 rule.
+
+Use the following complete description shape for this branch. Replace
+<target stream type> and <unknown type> with their exact represented types.
+Choose kind="rule" for a rule and kind="schema" for a schema. All other
+values below apply to BOTH kinds. Each outer proposal still needs its own
+fresh name and its description object.
+
+```json
+{
+  "associated_relation": "",
+  "component_mode": "all_once",
+  "formation_kind": "",
+  "input_type": "<target stream type>",
+  "kind": "rule",
+  "output_type": "<unknown type>",
+  "parents": [],
+  "procedure_family": "",
+  "selected_position": "",
+  "structure_arity": "2",
+  "structure_constructor": "",
+  "uses_procedure": "F3"
+}
+```
+
+Before submitting, check every proposed description separately against its
+licensed shape. A valid schema does not compensate for an incomplete rule
+in the same response. KSU does not fill missing semantic fields. This is a
+reminder of the existing admission contract, not a new inference rule.
+If the Pair projections are not yet persistent, use the positional_projection
+descriptions specified above instead of this F3 rule/schema shape.
+
 For NO_LOCAL_SOLUTION, route="", binding={"unknown":"","value":""}, trace=[], proposals=[]. This is admissible only when no local route succeeds and no enabled construction succeeds. Never manufacture a path to obtain a plausible answer.
 
 Episode controls independently specify construction_allowed, proposal_allowed and insertion_allowed. If proposal_allowed=false, proposals must be empty. If insertion_allowed=false, KSU leaves persistent KS byte-for-byte unchanged; an admissible ordinary solution may still be accepted. Deliberate disabled controls are part of the scientific experiment. A correct value unsupported by an admissible path is rejected.

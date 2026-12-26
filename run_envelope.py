@@ -1,5 +1,5 @@
 """Main-folder entry: no arguments opens the interactive menu."""
-from envelope_ui import entry
+from envelope_ui import launch
 
 if __name__ == "__main__":
-    raise SystemExit(entry())
+    EXIT_CODE = launch()

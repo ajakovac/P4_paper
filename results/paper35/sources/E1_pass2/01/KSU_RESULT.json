@@ -1,0 +1,27 @@
+{
+  "decision": "ACCEPT",
+  "reason": "solution path and proposed additions replayed",
+  "proposal_decisions": [
+    {
+      "name": "P1",
+      "admissible": true,
+      "inserted": true
+    },
+    {
+      "name": "P2",
+      "admissible": true,
+      "inserted": true
+    }
+  ],
+  "admitted": [
+    "P1",
+    "P2"
+  ],
+  "ks_before_sha256": "0338af37a059c2560855c9fceb10523a75b0f1a7007704f632039609e5862d75",
+  "ks_after_sha256": "ca3bc809da85200ee8dae67ce8c4e2c88c77a786903e1fbebe16d791307b27a4",
+  "episode_controls": {
+    "construction_allowed": true,
+    "proposal_allowed": true,
+    "insertion_allowed": true
+  }
+}

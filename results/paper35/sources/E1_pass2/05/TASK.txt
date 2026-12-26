@@ -1,0 +1,12 @@
+
+--------------------------------------------------------------------
+ORIGINAL TASK T1_4
+  U14A = [A1B1, A2B2, A3B3]
+  U14B = [A3B2, A1B3, A2B1]
+  U14C = [A2B3, A3B1, ?]
+  UNKNOWN: X1_4 at U14C/I2
+TASK LAW(S) / CONSTRAINT(S):
+  - none explicit
+--------------------------------------------------------------------
+CONTROLS: construction_allowed=on, proposal_allowed=on, insertion_allowed=on
+ACTUAL VISIBLE KS SHA256: e3f75290fa225139bf436a5b33f176941f2c2782c9a90687186c746577d3cfb6

@@ -1,0 +1,11 @@
+{
+  "envelope_version": "v09",
+  "episode_controls": {
+    "construction_allowed": true,
+    "insertion_allowed": true,
+    "proposal_allowed": true
+  },
+  "request_sha256": "ab62079bfa9e46dc7fbca1073c8c74a2cb13c58342c8a58752d74571118948eb",
+  "task_sha256": "1826b6f5d0db2d2a7781affb08cbb34753c33c4cc9f83e76ac7050eed760a0a2",
+  "visible_ks_sha256": "64284c948034fa06f5ffa0492aaa8cda6d14654424bd81f0654cea3655ef65eb"
+}
